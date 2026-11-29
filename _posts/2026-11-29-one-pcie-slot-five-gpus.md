@@ -4,7 +4,6 @@ author: zero
 tags: homelab ai hardware gmktec amd nvidia local-llm
 description: "How one PCIe slot ended up driving five GPUs for local AI: the build, the PCIe switch that makes it possible, the results I am happiest with, and tips worth copying on a smaller budget."
 image: /assets/images/neox1-lab.png
-published: false
 hero:
   src: /assets/images/neox1/build/30-two-sided-ai-beast.jpg
   alt: "A poster headed Two Sided AI Beast, with NVIDIA RTX and AMD Radeon logos above a photo of the open rack: two RTX 3090s and two Radeon AI PRO R9700s on the top shelf, thick bundles of power cables, and the GMKtec NEO-X1 Pro on its side below."

@@ -204,7 +204,7 @@ goes in which part is still a proposal. The part numbers in the tables refer to 
 
 | Part | Subject | Pictures |
 |---|---|---|
-| Overview | What the build is, why it is worth doing, what to copy. **Written** (`_posts/2026-10-16-one-pcie-slot-five-gpus.md`). | Used: 30 and a crop of 28 side by side as the header, and 10, 9, 18, 20, 26 in the gallery, plus the three rack photos |
+| Overview | What the build is, why it is worth doing, what to copy. **Written** (`_posts/2026-11-29-one-pcie-slot-five-gpus.md`). | Used: 30 and a crop of 28 side by side as the header, and 10, 9, 18, 20, 26 in the gallery, plus the three rack photos |
 | 1 | The host: what the NEO-X1 Pro offers, and where the build started | 10, 11, 14, and 29 or an existing rack photo |
 | 2 | The cards: R9700, RTX 3090, RTX 5070 | 2, 3, 9, 12, optionally 1, 6, 8, 13 |
 | 3 | Getting GPUs outside the box: docks, OCuLink, PCIe switches, power and the frame | 5, 15, 18, 20, 21, 22, 23, 24, 26, 28, optionally 19, 25 |

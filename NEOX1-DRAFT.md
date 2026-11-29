@@ -11,15 +11,16 @@ measurements, the complete DFlash table and the daily-use section) is in git at 
 
 | Post | Subject | State |
 | --- | --- | --- |
-| Overview | What the build is, what is good about it, what to copy on a smaller budget | Written, `published: false` |
+| Overview | What the build is, what is good about it, what to copy on a smaller budget | Written. Dated 2026-11-29 with `published: false` removed, so it goes live on the next push to `master` |
 | 1 | The host: what the NEO-X1 Pro offers, and where the build started | Not started |
 | 2 | The cards: R9700, RTX 3090, RTX 5070 | Not started |
 | 3 | Getting GPUs outside the box: docks, OCuLink, PCIe switches, power, the frame | Not started |
 | 4 | Making the models fast: engines, tuning, benchmarks | Not started |
 | 5 | Running it every day, and which configuration to build | Not started |
 
-Before publishing the overview: rename the file to its real publication date (the URL and the two
-preview scripts carry `2026/10/16`), and do not link to the parts until they exist.
+On 2026-11-29 the owner asked to publish the overview that day. The file was renamed from
+`2026-10-16-…` to `2026-11-29-one-pcie-slot-five-gpus.md` and `published: false` was removed; the URL
+in the two preview scripts follows it. Do not link to the parts until they exist.
 
 **Owner feedback applied 2026-11-26:**
 - Title and URL made generic: "One PCIe Slot, Five GPUs: Taking Local AI to the Next Level",
@@ -154,7 +155,7 @@ placement, which is now measured and no longer "intended".
 
 ## Files
 
-- `_posts/2026-10-16-one-pcie-slot-five-gpus.md`: article; `published: false` deliberately keeps it out of normal builds.
+- `_posts/2026-11-29-one-pcie-slot-five-gpus.md`: article. `published: false` kept it out of normal builds until 2026-11-29.
 - `neox1-lab/index.html`: standalone interactive embed.
 - `assets/neox1/`: renderer, scoped CSS, static topology fallback and comparison CSV.
 - `assets/images/neox1-lab.png`: social image captured from the actual renderer.
@@ -170,14 +171,14 @@ The generated `_site/` directory contains a local preview of the full draft. On 
 With the repository's Ruby dependencies installed:
 
 ```sh
-SECURITY_FEEDS=off bundle exec jekyll serve --unpublished
+SECURITY_FEEDS=off bundle exec jekyll serve
 ```
 
-Article: `/2026/10/16/one-pcie-slot-five-gpus.html`
+Article: `/2026/11/29/one-pcie-slot-five-gpus.html`
 
 Interactive model: `/neox1-lab/`
 
-The draft build also contains the article in feeds and indexes locally. Only a normal build with `published: false` excludes it. The interactive assets themselves are ordinary static files, so keep this branch unmerged until ready to release them too.
+Since 2026-11-29 a normal build includes the article, in the blog index and the feed as well. Before that it needed `--unpublished`. The interactive assets are ordinary static files and have been on `master` since 2026-11-26.
 
 ## Editorial choices and provenance
 
@@ -227,7 +228,7 @@ No new inference benchmark was run for the article. October 10 measurements pred
 
 ## Publication
 
-After reviewing the text and visual, remove `published: false` (or set it to `true`) and use the repository's usual PR/merge workflow. A push to `master` triggers the existing public Pages deployment. Update the post date if desired before sharing its URL. No changes to the site's deployment pipeline are necessary.
+Done locally on 2026-11-29: `published: false` removed and the post dated that day. A push to `master` triggers the existing public Pages deployment, and the post's public URL is `https://sv-zeroone.github.io/2026/11/29/one-pcie-slot-five-gpus.html`. No changes to the site's deployment pipeline are necessary.
 
 ## Validation completed
 

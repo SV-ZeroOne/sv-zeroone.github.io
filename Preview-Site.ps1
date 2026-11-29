@@ -24,9 +24,8 @@
   Build without _drafts/ (what the public site shows).
 
 .PARAMETER Unpublished
-  Also render posts whose front matter says "published: false" (the NEO-X1 Pro
-  post is held back this way). Drafts mode does not cover them: it only adds
-  the _drafts/ folder.
+  Also render posts whose front matter says "published: false". Drafts mode
+  does not cover them: it only adds the _drafts/ folder.
 
 .PARAMETER SkipBuild
   Serve the existing _site/ without rebuilding.
@@ -42,7 +41,8 @@
   .\Preview-Site.ps1 -Page /k8-range/      # rebuild, open the 3D view full screen
   .\Preview-Site.ps1 -SkipBuild -Page /    # just open the home page
   .\Preview-Site.ps1 -Check                # rebuild + html-proofer
-  .\Preview-Site.ps1 -Unpublished -Page /2026/10/16/one-pcie-slot-five-gpus.html   # the held-back NEO-X1 post
+  .\Preview-Site.ps1 -Page /2026/11/29/one-pcie-slot-five-gpus.html   # the NEO-X1 post
+  .\Preview-Site.ps1 -Unpublished -Page <its URL>   # a post held back with "published: false"
   .\Preview-Site.ps1 -Stop                 # stop the local server
 #>
 [CmdletBinding()]
