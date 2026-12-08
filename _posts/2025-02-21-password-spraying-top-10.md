@@ -286,7 +286,7 @@ By adhering to these best practices, red teamers can effectively simulate real-w
 
 ### Dynamic IP Rotation and Proxy Integration
 
-Password spraying tools targeting Microsoft authentication endpoints often incorporate dynamic IP rotation and proxy integration to avoid detection and bypass rate-limiting mechanisms. These features are particularly useful when targeting services like [Azure Active Directory](https://github.com/topics/azuread) and [Office 365](https://github.com/topics/office365), where failed login attempts from the same IP address can trigger account lockouts or alert administrators.
+Password spraying tools targeting Microsoft authentication endpoints often incorporate dynamic IP rotation and proxy integration to avoid detection and bypass rate-limiting mechanisms. These features are particularly useful when targeting services like [Azure Active Directory](https://github.com/topics/azuread) and [Office 365](https://github.com/topics/office-365), where failed login attempts from the same IP address can trigger account lockouts or alert administrators.
 
 - **FireProx Integration**: Tools like [MSOLSpray](https://github.com/dafthack/MSOLSpray) and [CredMaster](https://github.com/knavesec/CredMaster) leverage FireProx APIs to dynamically rotate the source IP address for authentication requests. This approach minimizes the risk of detection and enhances operational security during engagements.
 - **Round-Robin Proxies**: [TREVORspray](https://github.com/blacklanternsecurity/TREVORspray) supports round-robin proxying, allowing users to distribute requests across multiple IPs. This feature is particularly effective when conducting long-running password spray operations.
@@ -797,7 +797,7 @@ Looking ahead, the implications of emerging trends such as AI-driven password pr
 - [https://github.com/timb-machine-mirrors/blacklanternsecurity-TREVORspray/](https://github.com/timb-machine-mirrors/blacklanternsecurity-TREVORspray/)
 - [https://github.com/topics/passphrase-generator](https://github.com/topics/passphrase-generator)
 - [https://github.com/blacklanternsecurity/TREVORspray/blob/trevorspray-v2/blogpost.md](https://github.com/blacklanternsecurity/TREVORspray/blob/trevorspray-v2/blogpost.md)
-- [https://github.com/topics/office365](https://github.com/topics/office365)
+- [https://github.com/topics/office-365](https://github.com/topics/office-365)
 - [https://www.reddit.com/r/PasswordManagers/comments/18mamrv/best_password_managers_comparison_table/](https://www.reddit.com/r/PasswordManagers/comments/18mamrv/best_password_managers_comparison_table/)
 - [https://github.com/0xZDH/o365spray](https://github.com/0xZDH/o365spray)
 - [https://github.com/y0k4i-1337/MSOLSpray](https://github.com/y0k4i-1337/MSOLSpray)
