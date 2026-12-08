@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family='Monaco, "Lucida Console", Consolas, "Courier New", monospace'>
+<title id="t">Qwen4-35B-A3B: one model, four engines, two cards</title>
+<desc id="d">A block diagram. Qwen4-35B-A3B feeds four lanes, each an inference engine on one graphics card, with a bar for its speed writing code: llama.cpp ROCm on a Radeon R9700, llama.cpp Vulkan on a Radeon R9700, llama.cpp CUDA on an RTX 3090, and Brilliance on a Radeon R9700, which is the fastest.</desc>
+<style>.tok{animation:flow linear infinite}@keyframes flow{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}.glow{animation:glow 3s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b5e853" stroke-opacity=".05"/></pattern><radialGradient id="v" cx="50%" cy="45%" r="75%"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient></defs>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="#0e100e"/>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="url(#g)"/>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="url(#v)"/>
+<text x="40.0" y="40.0" fill="#b5e853" font-size="14" text-anchor="start" letter-spacing="2">QWEN4-35B-A3B  //  WEEKEND BENCHMARK</text>
+<text x="40.0" y="76.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">One model, four engines, two cards</text>
+<text x="40.0" y="102.0" fill="#9c9c9c" font-size="15" text-anchor="start">Tokens per second writing code. One request, one GPU, 4-bit quant.</text>
+<rect x="960.0" y="28.0" width="14.0" height="14.0" rx="3" fill="#e76624"/>
+<text x="982.0" y="40.0" fill="#9c9c9c" font-size="14" text-anchor="start">AMD</text>
+<rect x="1050.0" y="28.0" width="14.0" height="14.0" rx="3" fill="#00a888"/>
+<text x="1072.0" y="40.0" fill="#9c9c9c" font-size="14" text-anchor="start">NVIDIA</text>
+<rect x="40.0" y="128.0" width="220.0" height="334.0" rx="8" fill="#171a17" stroke="#b5e853" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="60.0" y="180.0" fill="#efefef" font-size="36" text-anchor="start" font-weight="700">Qwen4</text>
+<text x="60.0" y="208.0" fill="#9c9c9c" font-size="20" text-anchor="start">35B-A3B</text>
+<line x1="60" y1="228" x2="240" y2="228" stroke="#474747"/>
+<text x="60.0" y="260.0" fill="#efefef" font-size="14" text-anchor="start">35B backbone,</text>
+<text x="60.0" y="279.0" fill="#9c9c9c" font-size="14" text-anchor="start">3B used per token</text>
+<text x="60.0" y="318.0" fill="#efefef" font-size="14" text-anchor="start">20B n-gram table</text>
+<text x="60.0" y="337.0" fill="#9c9c9c" font-size="14" text-anchor="start">in RAM or on SSD</text>
+<text x="60.0" y="376.0" fill="#efefef" font-size="14" text-anchor="start">built-in draft</text>
+<text x="60.0" y="395.0" fill="#9c9c9c" font-size="14" text-anchor="start">head (MTP)</text>
+<text x="60.0" y="444.0" fill="#b5e853" font-size="14" text-anchor="start">57B in total</text>
+<line x1="260" y1="166.0" x2="300" y2="166.0" stroke="#474747" stroke-width="2"/>
+<line x1="540" y1="166.0" x2="570" y2="166.0" stroke="#474747" stroke-width="2"/>
+<line x1="770" y1="166.0" x2="800" y2="166.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="128.0" width="240.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="161.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">llama.cpp · ROCm</text>
+<text x="318.0" y="184.0" fill="#9c9c9c" font-size="13" text-anchor="start">MTP drafting</text>
+<rect x="570.0" y="128.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#e76624" stroke-opacity=".8"/>
+<rect x="570.0" y="128.0" width="6.0" height="76.0" rx="3" fill="#e76624"/>
+<text x="592.0" y="161.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Radeon R9700</text>
+<text x="592.0" y="184.0" fill="#9c9c9c" font-size="13" text-anchor="start">AMD · 32 GB</text>
+<clipPath id="c0"><path d="M800.0,138.0 H889.6 Q894.6,138.0 894.6,143.0 V161.0 Q894.6,166.0 889.6,166.0 H800.0 Z" fill="#fff"/></clipPath>
+<path d="M800.0,138.0 H889.6 Q894.6,138.0 894.6,143.0 V161.0 Q894.6,166.0 889.6,166.0 H800.0 Z" fill="#e76624"/>
+<line x1="760" y1="152.0" x2="934.6" y2="152.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c0)" class="tok" style="animation-duration:0.599s"/>
+<text x="906.6" y="162.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">111</text>
+<text x="968.6" y="162.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<text x="800.0" y="190.0" fill="#9c9c9c" font-size="13" text-anchor="start">115K-token prompt read in 55 s</text>
+<line x1="260" y1="252.0" x2="300" y2="252.0" stroke="#474747" stroke-width="2"/>
+<line x1="540" y1="252.0" x2="570" y2="252.0" stroke="#474747" stroke-width="2"/>
+<line x1="770" y1="252.0" x2="800" y2="252.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="214.0" width="240.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="247.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">llama.cpp · Vulkan</text>
+<text x="318.0" y="270.0" fill="#9c9c9c" font-size="13" text-anchor="start">MTP drafting</text>
+<rect x="570.0" y="214.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#e76624" stroke-opacity=".8"/>
+<rect x="570.0" y="214.0" width="6.0" height="76.0" rx="3" fill="#e76624"/>
+<text x="592.0" y="247.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Radeon R9700</text>
+<text x="592.0" y="270.0" fill="#9c9c9c" font-size="13" text-anchor="start">AMD · 32 GB</text>
+<clipPath id="c1"><path d="M800.0,224.0 H917.8 Q922.8,224.0 922.8,229.0 V247.0 Q922.8,252.0 917.8,252.0 H800.0 Z" fill="#fff"/></clipPath>
+<path d="M800.0,224.0 H917.8 Q922.8,224.0 922.8,229.0 V247.0 Q922.8,252.0 917.8,252.0 H800.0 Z" fill="#e76624"/>
+<line x1="760" y1="238.0" x2="962.8" y2="238.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c1)" class="tok" style="animation-duration:0.462s"/>
+<text x="934.8" y="248.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">144</text>
+<text x="996.8" y="248.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<text x="800.0" y="276.0" fill="#9c9c9c" font-size="13" text-anchor="start">115K-token prompt read in 55 s</text>
+<line x1="260" y1="338.0" x2="300" y2="338.0" stroke="#474747" stroke-width="2"/>
+<line x1="540" y1="338.0" x2="570" y2="338.0" stroke="#474747" stroke-width="2"/>
+<line x1="770" y1="338.0" x2="800" y2="338.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="300.0" width="240.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="333.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">llama.cpp · CUDA</text>
+<text x="318.0" y="356.0" fill="#9c9c9c" font-size="13" text-anchor="start">MTP drafting</text>
+<rect x="570.0" y="300.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#00a888" stroke-opacity=".8"/>
+<rect x="570.0" y="300.0" width="6.0" height="76.0" rx="3" fill="#00a888"/>
+<text x="592.0" y="333.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">RTX 3090</text>
+<text x="592.0" y="356.0" fill="#9c9c9c" font-size="13" text-anchor="start">NVIDIA · 24 GB</text>
+<clipPath id="c2"><path d="M800.0,310.0 H941.1 Q946.1,310.0 946.1,315.0 V333.0 Q946.1,338.0 941.1,338.0 H800.0 Z" fill="#fff"/></clipPath>
+<path d="M800.0,310.0 H941.1 Q946.1,310.0 946.1,315.0 V333.0 Q946.1,338.0 941.1,338.0 H800.0 Z" fill="#00a888"/>
+<line x1="760" y1="324.0" x2="986.1" y2="324.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c2)" class="tok" style="animation-duration:0.388s"/>
+<text x="958.1" y="334.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">172</text>
+<text x="1020.1" y="334.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<text x="800.0" y="362.0" fill="#9c9c9c" font-size="13" text-anchor="start">115K-token prompt read in 33 s</text>
+<rect x="292.0" y="381.0" width="888.0" height="86.0" rx="10" fill="#b5e853" fill-opacity=".06" stroke="#b5e853" stroke-opacity=".7" class="glow"/>
+<line x1="260" y1="424.0" x2="300" y2="424.0" stroke="#474747" stroke-width="2"/>
+<line x1="540" y1="424.0" x2="570" y2="424.0" stroke="#474747" stroke-width="2"/>
+<line x1="770" y1="424.0" x2="800" y2="424.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="386.0" width="240.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="419.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Brilliance</text>
+<text x="318.0" y="442.0" fill="#9c9c9c" font-size="13" text-anchor="start">Radiance + DFlash2</text>
+<rect x="570.0" y="386.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#e76624" stroke-opacity=".8"/>
+<rect x="570.0" y="386.0" width="6.0" height="76.0" rx="3" fill="#e76624"/>
+<text x="592.0" y="419.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Radeon R9700</text>
+<text x="592.0" y="442.0" fill="#9c9c9c" font-size="13" text-anchor="start">AMD · 32 GB</text>
+<clipPath id="c3"><path d="M800.0,396.0 H1034.6 Q1039.6,396.0 1039.6,401.0 V419.0 Q1039.6,424.0 1034.6,424.0 H800.0 Z" fill="#fff"/></clipPath>
+<path d="M800.0,396.0 H1034.6 Q1039.6,396.0 1039.6,401.0 V419.0 Q1039.6,424.0 1034.6,424.0 H800.0 Z" fill="#e76624"/>
+<line x1="760" y1="410.0" x2="1079.6" y2="410.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c3)" class="tok" style="animation-duration:0.237s"/>
+<text x="1051.6" y="420.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">282</text>
+<text x="1113.6" y="420.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<text x="800.0" y="448.0" fill="#b5e853" font-size="13" text-anchor="start">115K-token prompt read in 13 s</text>
+<rect x="40.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="62.0" y="552.0" fill="#b5e853" font-size="40" text-anchor="start" font-weight="700">2×</text>
+<text x="182.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">from the engine alone:</text>
+<text x="182.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">Brilliance vs llama.cpp</text>
+<text x="182.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">on the same R9700</text>
+<rect x="420.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="442.0" y="552.0" fill="#b5e853" font-size="40" text-anchor="start" font-weight="700">+15%</text>
+<text x="562.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">from the new model:</text>
+<text x="562.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">Qwen4 vs Qwen3.6, both</text>
+<text x="562.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">on llama.cpp Vulkan</text>
+<rect x="800.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="822.0" y="552.0" fill="#b5e853" font-size="40" text-anchor="start" font-weight="700">13 s</text>
+<text x="942.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">to read a 115K-token</text>
+<text x="942.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">prompt, against 33 to</text>
+<text x="942.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">55 s on llama.cpp</text>
+<text x="40.0" y="614.0" fill="#9c9c9c" font-size="12" text-anchor="start">Mean of 2 runs, 512-token answers, thinking off. GMKtec NEO-X1 Pro, 5 and 6 December 2026.</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 442" width="760" height="442" role="img" aria-label="How drafting makes Qwen4 faster" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title>How drafting makes Qwen4 faster</title>
+<desc>Four rows compare no drafting, MTP, DFlash2 and n-gram drafting, with the measured speed of each.</desc>
+
+<rect x="0.0" y="0.0" width="760.0" height="442.0" rx="8" fill="#191919"/>
+<text x="20.0" y="30.0" fill="#efefef" font-size="16" text-anchor="start" font-weight="600">How drafting makes Qwen4 faster</text>
+<text x="20.0" y="50.0" fill="#9c9c9c" font-size="12" text-anchor="start">A cheap drafter guesses the next tokens; the model checks them in one pass and throws away wrong guesses.</text>
+<rect x="20.0" y="64.0" width="12.0" height="12.0" rx="2" fill="#338ced"/>
+<text x="38.0" y="74.0" fill="#9c9c9c" font-size="12" text-anchor="start">computed by the model</text>
+<rect x="190.0" y="64.8" width="10.5" height="10.5" rx="2" fill="#338ced" fill-opacity=".22" stroke="#338ced" stroke-width="1.5"/>
+<text x="208.0" y="74.0" fill="#9c9c9c" font-size="12" text-anchor="start">guessed by the drafter, then checked</text>
+<text x="20.0" y="120.0" fill="#efefef" font-size="13.5" text-anchor="start" font-weight="600">No drafting</text>
+<text x="20.0" y="138.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">The model computes one</text>
+<text x="20.0" y="153.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">token on each pass.</text>
+<rect x="246.0" y="110.0" width="20.0" height="20.0" rx="3" fill="#338ced"/>
+<text x="246.0" y="150.0" fill="#9c9c9c" font-size="11" text-anchor="start">1 token per pass</text>
+<text x="740.0" y="126.0" fill="#efefef" font-size="18" text-anchor="end" font-weight="600">112 tok/s</text>
+<text x="740.0" y="150.0" fill="#9c9c9c" font-size="11" text-anchor="end">code, llama.cpp Vulkan, R9700</text>
+<line x1="20" y1="172" x2="740" y2="172" stroke="#303030"/>
+<text x="20.0" y="196.0" fill="#efefef" font-size="13.5" text-anchor="start" font-weight="600">MTP (llama.cpp)</text>
+<text x="20.0" y="214.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">Qwen4&#x27;s built-in draft head</text>
+<text x="20.0" y="229.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">guesses the next 2 tokens.</text>
+<rect x="246.0" y="186.0" width="20.0" height="20.0" rx="3" fill="#338ced"/>
+<rect x="270.8" y="186.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="294.8" y="186.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<text x="246.0" y="226.0" fill="#9c9c9c" font-size="11" text-anchor="start">up to 3 tokens per pass</text>
+<text x="740.0" y="202.0" fill="#efefef" font-size="18" text-anchor="end" font-weight="600">112 → 144</text>
+<text x="740.0" y="226.0" fill="#9c9c9c" font-size="11" text-anchor="end">same setup, +29%</text>
+<line x1="20" y1="248" x2="740" y2="248" stroke="#303030"/>
+<text x="20.0" y="272.0" fill="#efefef" font-size="13.5" text-anchor="start" font-weight="600">DFlash2 (Brilliance)</text>
+<text x="20.0" y="290.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">A small side model guesses</text>
+<text x="20.0" y="305.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">up to 7 tokens at once.</text>
+<rect x="246.0" y="262.0" width="20.0" height="20.0" rx="3" fill="#338ced"/>
+<rect x="270.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="294.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="318.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="342.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="366.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="390.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="414.8" y="262.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<text x="246.0" y="302.0" fill="#9c9c9c" font-size="11" text-anchor="start">up to 8 tokens per pass</text>
+<text x="740.0" y="278.0" fill="#efefef" font-size="18" text-anchor="end" font-weight="600">146 → 282</text>
+<text x="740.0" y="302.0" fill="#9c9c9c" font-size="11" text-anchor="end">code, Brilliance, R9700, +93%</text>
+<line x1="20" y1="324" x2="740" y2="324" stroke="#303030"/>
+<text x="20.0" y="348.0" fill="#efefef" font-size="13.5" text-anchor="start" font-weight="600">n-gram drafting (llama.cpp)</text>
+<text x="20.0" y="366.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">Copies runs of text that are</text>
+<text x="20.0" y="381.0" fill="#9c9c9c" font-size="11.5" text-anchor="start">already in the prompt.</text>
+<rect x="246.0" y="338.0" width="20.0" height="20.0" rx="3" fill="#338ced"/>
+<rect x="270.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="294.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="318.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="342.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="366.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="390.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="414.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.22" stroke="#338ced" stroke-opacity="1.00" stroke-width="1.5"/>
+<rect x="438.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.18" stroke="#338ced" stroke-opacity="0.80" stroke-width="1.5"/>
+<rect x="462.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.13" stroke="#338ced" stroke-opacity="0.60" stroke-width="1.5"/>
+<rect x="486.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.09" stroke="#338ced" stroke-opacity="0.40" stroke-width="1.5"/>
+<rect x="510.8" y="338.8" width="18.5" height="18.5" rx="3" fill="#338ced" fill-opacity="0.06" stroke="#338ced" stroke-opacity="0.25" stroke-width="1.5"/>
+<text x="246.0" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="start">long runs when the answer repeats the prompt</text>
+<text x="740.0" y="354.0" fill="#efefef" font-size="18" text-anchor="end" font-weight="600">186 → 271</text>
+<text x="740.0" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="end">file rewrite, RTX 3090, on top of MTP, +45%</text>
+<text x="20.0" y="430.0" fill="#9c9c9c" font-size="11" text-anchor="start">Mean of 2 runs, 512-token answers, thinking off. Drafting gains most on predictable output such as code.</text>
+</svg>

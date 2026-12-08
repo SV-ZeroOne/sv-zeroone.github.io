@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 318" width="760" height="318" role="img" aria-label="Stock vs uncensored Qwen4-35B-A3B on Brilliance" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title>Stock vs uncensored Qwen4-35B-A3B on Brilliance</title>
+<rect width="760" height="318" rx="8" fill="#191919"/>
+<text x="20" y="30" fill="#efefef" font-size="16" font-weight="600">Stock vs uncensored Qwen4-35B-A3B on Brilliance</text>
+<text x="20" y="50" fill="#9c9c9c" font-size="12">One R9700, one request, 512-token answer, thinking off. The two runs were back to back.</text>
+<rect x="20" y="62" width="10" height="10" rx="2" fill="#338ced"/>
+<text x="35" y="71" fill="#9c9c9c" font-size="12">Stock (IQ4R-V4 + DFlash2)</text>
+<rect x="237.0" y="62" width="10" height="10" rx="2" fill="#d28e05"/>
+<text x="252.0" y="71" fill="#9c9c9c" font-size="12">Uncensored (same build)</text>
+<line x1="270.0" y1="80" x2="270.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="270.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">0</text>
+<line x1="340.0" y1="80" x2="340.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="340.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">100</text>
+<line x1="410.0" y1="80" x2="410.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="410.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">200</text>
+<line x1="480.0" y1="80" x2="480.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="480.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">300</text>
+<line x1="550.0" y1="80" x2="550.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="550.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">400</text>
+<line x1="620.0" y1="80" x2="620.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="620.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">500</text>
+<line x1="690.0" y1="80" x2="690.0" y2="260" stroke="#303030" stroke-width="1"/>
+<text x="690.0" y="276" fill="#9c9c9c" font-size="11" text-anchor="middle">600</text>
+<line x1="270" y1="80" x2="270" y2="260" stroke="#474747" stroke-width="1"/>
+<text x="690" y="290" fill="#9c9c9c" font-size="11" text-anchor="end">tokens per second</text>
+<text x="260" y="105.0" fill="#efefef" font-size="13" text-anchor="end">Code</text>
+<path d="M270.0,86.0 H521.6 Q525.6,86.0 525.6,90.0 V96.0 Q525.6,100.0 521.6,100.0 H270.0 Z" fill="#338ced"/>
+<text x="531.6" y="97" fill="#efefef" font-size="12">365</text>
+<path d="M270.0,102.0 H515.7 Q519.7,102.0 519.7,106.0 V112.0 Q519.7,116.0 515.7,116.0 H270.0 Z" fill="#d28e05"/>
+<text x="525.7" y="113" fill="#efefef" font-size="12">357</text>
+<text x="260" y="151.0" fill="#efefef" font-size="13" text-anchor="end">Prose</text>
+<path d="M270.0,132.0 H393.7 Q397.7,132.0 397.7,136.0 V142.0 Q397.7,146.0 393.7,146.0 H270.0 Z" fill="#338ced"/>
+<text x="403.7" y="143" fill="#efefef" font-size="12">182</text>
+<path d="M270.0,148.0 H408.4 Q412.4,148.0 412.4,152.0 V158.0 Q412.4,162.0 408.4,162.0 H270.0 Z" fill="#d28e05"/>
+<text x="418.4" y="159" fill="#efefef" font-size="12">204</text>
+<text x="260" y="197.0" fill="#efefef" font-size="13" text-anchor="end">JSON</text>
+<path d="M270.0,178.0 H417.1 Q421.1,178.0 421.1,182.0 V188.0 Q421.1,192.0 417.1,192.0 H270.0 Z" fill="#338ced"/>
+<text x="427.1" y="189" fill="#efefef" font-size="12">216</text>
+<path d="M270.0,194.0 H424.1 Q428.1,194.0 428.1,198.0 V204.0 Q428.1,208.0 424.1,208.0 H270.0 Z" fill="#d28e05"/>
+<text x="434.1" y="205" fill="#efefef" font-size="12">226</text>
+<text x="260" y="243.0" fill="#efefef" font-size="13" text-anchor="end">Edit a 4K-token file</text>
+<path d="M270.0,224.0 H572.3 Q576.3,224.0 576.3,228.0 V234.0 Q576.3,238.0 572.3,238.0 H270.0 Z" fill="#338ced"/>
+<text x="582.3" y="235" fill="#efefef" font-size="12">438</text>
+<path d="M270.0,240.0 H606.8 Q610.8,240.0 610.8,244.0 V250.0 Q610.8,254.0 606.8,254.0 H270.0 Z" fill="#d28e05"/>
+<text x="616.8" y="251" fill="#efefef" font-size="12">487</text>
+<text x="20" y="306" fill="#9c9c9c" font-size="11">Mean of 2 runs. Uncensored = davetha&#x27;s build of OpenUncensored/Qwen4-35B-A3B-Uncensored.</text>
+</svg>

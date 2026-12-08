@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 518" width="760" height="518" role="img" aria-label="Writing speed for every setup I tested" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title>Writing speed for every setup I tested</title>
+<desc>A heat map of writing speed: three models, their engines and cards, by kind of output.</desc>
+
+<rect x="0.0" y="0.0" width="760.0" height="518.0" rx="8" fill="#191919"/>
+<text x="20.0" y="30.0" fill="#efefef" font-size="16" text-anchor="start" font-weight="600">Writing speed for every setup I tested</text>
+<text x="20.0" y="50.0" fill="#9c9c9c" font-size="12" text-anchor="start">Tokens per second on one GPU. One request, 512-token answer, thinking off. Brighter is faster.</text>
+<text x="357.5" y="88.0" fill="#9c9c9c" font-size="12" text-anchor="middle">Code</text>
+<text x="466.5" y="88.0" fill="#9c9c9c" font-size="12" text-anchor="middle">Prose</text>
+<text x="575.5" y="88.0" fill="#9c9c9c" font-size="12" text-anchor="middle">JSON</text>
+<text x="684.5" y="88.0" fill="#9c9c9c" font-size="12" text-anchor="middle">Rewrite a file</text>
+<text x="20.0" y="115.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">Qwen3.6-35B-A3B</text>
+<text x="32.0" y="143.0" fill="#efefef" font-size="12.5" text-anchor="start">llama.cpp Vulkan</text>
+<text x="292.0" y="143.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">R9700</text>
+<rect x="304.0" y="124.0" width="107.0" height="30.0" rx="3" fill="#1b64be"/>
+<text x="357.5" y="144.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">126</text>
+<rect x="413.0" y="124.0" width="107.0" height="30.0" rx="3" fill="#1b64be"/>
+<text x="466.5" y="144.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">125</text>
+<rect x="522.0" y="124.0" width="107.0" height="30.0" rx="3" fill="#1b64be"/>
+<text x="575.5" y="144.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">125</text>
+<rect x="631.0" y="124.0" width="107.0" height="30.0" rx="3" fill="#1b63bc"/>
+<text x="684.5" y="144.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">122</text>
+<text x="20.0" y="179.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">Qwen3.8-27B (dense)</text>
+<text x="32.0" y="207.0" fill="#efefef" font-size="12.5" text-anchor="start">vLLM-Radiance + DFlash2</text>
+<text x="292.0" y="207.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">R9700</text>
+<rect x="304.0" y="188.0" width="107.0" height="30.0" rx="3" fill="#1d68c3"/>
+<text x="357.5" y="208.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">133</text>
+<rect x="413.0" y="188.0" width="107.0" height="30.0" rx="3" fill="#114e9c"/>
+<text x="466.5" y="208.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">82</text>
+<rect x="522.0" y="188.0" width="107.0" height="30.0" rx="3" fill="#1a62bb"/>
+<text x="575.5" y="208.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">121</text>
+<rect x="631.0" y="188.0" width="107.0" height="30.0" rx="3" fill="#59a1ee"/>
+<text x="684.5" y="208.0" fill="#0b0b0b" font-size="13" text-anchor="middle" font-weight="600">233</text>
+<text x="32.0" y="239.0" fill="#efefef" font-size="12.5" text-anchor="start">Brilliance + DFlash2</text>
+<text x="292.0" y="239.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">R9700</text>
+<rect x="304.0" y="220.0" width="107.0" height="30.0" rx="3" fill="#1d67c1"/>
+<text x="357.5" y="240.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">130</text>
+<rect x="413.0" y="220.0" width="107.0" height="30.0" rx="3" fill="#0e4389"/>
+<text x="466.5" y="240.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">62</text>
+<rect x="522.0" y="220.0" width="107.0" height="30.0" rx="3" fill="#1553a5"/>
+<text x="575.5" y="240.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">92</text>
+<rect x="631.0" y="220.0" width="107.0" height="30.0" rx="3" fill="#2f88ea"/>
+<text x="684.5" y="240.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">193</text>
+<text x="20.0" y="275.0" fill="#efefef" font-size="13" text-anchor="start" font-weight="600">Qwen4-35B-A3B</text>
+<text x="32.0" y="303.0" fill="#efefef" font-size="12.5" text-anchor="start">llama.cpp ROCm + MTP</text>
+<text x="292.0" y="303.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">R9700</text>
+<rect x="304.0" y="284.0" width="107.0" height="30.0" rx="3" fill="#195db4"/>
+<text x="357.5" y="304.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">111</text>
+<rect x="413.0" y="284.0" width="107.0" height="30.0" rx="3" fill="#1452a4"/>
+<text x="466.5" y="304.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">91</text>
+<rect x="522.0" y="284.0" width="107.0" height="30.0" rx="3" fill="#1656aa"/>
+<text x="575.5" y="304.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">98</text>
+<rect x="631.0" y="284.0" width="107.0" height="30.0" rx="3" fill="#1c66c1"/>
+<text x="684.5" y="304.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">129</text>
+<text x="32.0" y="335.0" fill="#efefef" font-size="12.5" text-anchor="start">llama.cpp Vulkan + MTP</text>
+<text x="292.0" y="335.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">R9700</text>
+<rect x="304.0" y="316.0" width="107.0" height="30.0" rx="3" fill="#216dca"/>
+<text x="357.5" y="336.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">144</text>
+<rect x="413.0" y="316.0" width="107.0" height="30.0" rx="3" fill="#195db4"/>
+<text x="466.5" y="336.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">111</text>
+<rect x="522.0" y="316.0" width="107.0" height="30.0" rx="3" fill="#1a61ba"/>
+<text x="575.5" y="336.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">119</text>
+<rect x="631.0" y="316.0" width="107.0" height="30.0" rx="3" fill="#2473d2"/>
+<text x="684.5" y="336.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">157</text>
+<text x="32.0" y="367.0" fill="#efefef" font-size="12.5" text-anchor="start">llama.cpp CUDA + MTP</text>
+<text x="292.0" y="367.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">RTX 3090</text>
+<rect x="304.0" y="348.0" width="107.0" height="30.0" rx="3" fill="#257bde"/>
+<text x="357.5" y="368.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">172</text>
+<rect x="413.0" y="348.0" width="107.0" height="30.0" rx="3" fill="#1e69c4"/>
+<text x="466.5" y="368.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">135</text>
+<rect x="522.0" y="348.0" width="107.0" height="30.0" rx="3" fill="#2371ce"/>
+<text x="575.5" y="368.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">152</text>
+<rect x="631.0" y="348.0" width="107.0" height="30.0" rx="3" fill="#2b84e6"/>
+<text x="684.5" y="368.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">186</text>
+<text x="32.0" y="399.0" fill="#efefef" font-size="12.5" text-anchor="start">llama.cpp CUDA + MTP + n-gram</text>
+<text x="292.0" y="399.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">RTX 3090</text>
+<rect x="304.0" y="380.0" width="107.0" height="30.0" rx="3" fill="#257bde"/>
+<text x="357.5" y="400.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">172</text>
+<rect x="413.0" y="380.0" width="107.0" height="30.0" rx="3" fill="#1f6ac6"/>
+<text x="466.5" y="400.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">138</text>
+<rect x="522.0" y="380.0" width="107.0" height="30.0" rx="3" fill="#216dca"/>
+<text x="575.5" y="400.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">144</text>
+<rect x="631.0" y="380.0" width="107.0" height="30.0" rx="3" fill="#7fb7f3"/>
+<text x="684.5" y="400.0" fill="#0b0b0b" font-size="13" text-anchor="middle" font-weight="600">271</text>
+<text x="32.0" y="431.0" fill="#efefef" font-size="12.5" text-anchor="start">Brilliance + DFlash2</text>
+<text x="292.0" y="431.0" fill="#9c9c9c" font-size="11.5" text-anchor="end">R9700</text>
+<rect x="304.0" y="412.0" width="107.0" height="30.0" rx="3" fill="#8bbdf4"/>
+<text x="357.5" y="432.0" fill="#0b0b0b" font-size="13" text-anchor="middle" font-weight="600">282</text>
+<rect x="413.0" y="412.0" width="107.0" height="30.0" rx="3" fill="#2b83e6"/>
+<text x="466.5" y="432.0" fill="#efefef" font-size="13" text-anchor="middle" font-weight="600">186</text>
+<rect x="522.0" y="412.0" width="107.0" height="30.0" rx="3" fill="#559fee"/>
+<text x="575.5" y="432.0" fill="#0b0b0b" font-size="13" text-anchor="middle" font-weight="600">229</text>
+<rect x="631.0" y="412.0" width="107.0" height="30.0" rx="3" fill="#c8e0fc"/>
+<text x="684.5" y="432.0" fill="#0b0b0b" font-size="13" text-anchor="middle" font-weight="600">345</text>
+<defs><linearGradient id="r"><stop offset="0.000" stop-color="#0e3d7e"/><stop offset="0.083" stop-color="#0f4a96"/><stop offset="0.167" stop-color="#1757ac"/><stop offset="0.250" stop-color="#1b64be"/><stop offset="0.333" stop-color="#2370cd"/><stop offset="0.417" stop-color="#257de0"/><stop offset="0.500" stop-color="#338ced"/><stop offset="0.583" stop-color="#519ced"/><stop offset="0.667" stop-color="#6aabf1"/><stop offset="0.750" stop-color="#84b9f3"/><stop offset="0.833" stop-color="#9dc8f7"/><stop offset="0.917" stop-color="#b6d5f8"/><stop offset="1.000" stop-color="#cce3fd"/></linearGradient></defs>
+<rect x="304.0" y="466.0" width="200.0" height="8.0" rx="2" fill="url(#r)"/>
+<text x="304.0" y="488.0" fill="#9c9c9c" font-size="11" text-anchor="start">50</text>
+<text x="504.0" y="488.0" fill="#9c9c9c" font-size="11" text-anchor="end">350 tok/s</text>
+<text x="292.0" y="475.0" fill="#9c9c9c" font-size="11" text-anchor="end">slower to faster</text>
+<text x="20.0" y="506.0" fill="#9c9c9c" font-size="11" text-anchor="start">Mean of 2 runs. 4-bit quants: Qwen3.6 UD-Q4_K_XL, Qwen3.8 MXFP4 / IQ4R-L-V4, Qwen4 UD-IQ4_XS / IQ4R-V4 (ROCm row: UD-Q4_K_XL).</text>
+</svg>

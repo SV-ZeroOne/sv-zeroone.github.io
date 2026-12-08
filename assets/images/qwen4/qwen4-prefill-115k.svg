@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" width="760" height="408" role="img" aria-label="Waiting time before the first word, 115K-token prompt" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title>Waiting time before the first word, 115K-token prompt</title>
+<rect width="760" height="408" rx="8" fill="#191919"/>
+<text x="20" y="30" fill="#efefef" font-size="16" font-weight="600">Waiting time before the first word, 115K-token prompt</text>
+<text x="20" y="50" fill="#9c9c9c" font-size="12">Time to read a 117,700-token document before answering. Shorter is better.</text>
+<rect x="20" y="62" width="10" height="10" rx="2" fill="#e76624"/>
+<text x="35" y="71" fill="#9c9c9c" font-size="12">Radeon R9700 (AMD)</text>
+<rect x="186.6" y="62" width="10" height="10" rx="2" fill="#00a888"/>
+<text x="201.6" y="71" fill="#9c9c9c" font-size="12">RTX 3090 (NVIDIA)</text>
+<line x1="270.0" y1="80" x2="270.0" y2="350" stroke="#303030" stroke-width="1"/>
+<text x="270.0" y="366" fill="#9c9c9c" font-size="11" text-anchor="middle">0</text>
+<line x1="375.0" y1="80" x2="375.0" y2="350" stroke="#303030" stroke-width="1"/>
+<text x="375.0" y="366" fill="#9c9c9c" font-size="11" text-anchor="middle">20</text>
+<line x1="480.0" y1="80" x2="480.0" y2="350" stroke="#303030" stroke-width="1"/>
+<text x="480.0" y="366" fill="#9c9c9c" font-size="11" text-anchor="middle">40</text>
+<line x1="585.0" y1="80" x2="585.0" y2="350" stroke="#303030" stroke-width="1"/>
+<text x="585.0" y="366" fill="#9c9c9c" font-size="11" text-anchor="middle">60</text>
+<line x1="690.0" y1="80" x2="690.0" y2="350" stroke="#303030" stroke-width="1"/>
+<text x="690.0" y="366" fill="#9c9c9c" font-size="11" text-anchor="middle">80</text>
+<line x1="270" y1="80" x2="270" y2="350" stroke="#474747" stroke-width="1"/>
+<text x="690" y="380" fill="#9c9c9c" font-size="11" text-anchor="end">seconds</text>
+<text x="260" y="91.5" fill="#efefef" font-size="13" text-anchor="end">Qwen3.6-35B-A3B</text>
+<text x="260" y="106.5" fill="#9c9c9c" font-size="11" text-anchor="end">llama.cpp Vulkan, R9700</text>
+<path d="M270.0,86.0 H614.5 Q618.5,86.0 618.5,90.0 V100.0 Q618.5,104.0 614.5,104.0 H270.0 Z" fill="#e76624"/>
+<text x="624.5" y="101" fill="#efefef" font-size="12">66</text>
+<text x="260" y="131.5" fill="#efefef" font-size="13" text-anchor="end">Qwen3.8-27B</text>
+<text x="260" y="146.5" fill="#9c9c9c" font-size="11" text-anchor="end">vLLM-Radiance, R9700</text>
+<path d="M270.0,126.0 H535.1 Q539.1,126.0 539.1,130.0 V140.0 Q539.1,144.0 535.1,144.0 H270.0 Z" fill="#e76624"/>
+<text x="545.1" y="141" fill="#efefef" font-size="12">51</text>
+<text x="260" y="171.5" fill="#efefef" font-size="13" text-anchor="end">Qwen3.8-27B</text>
+<text x="260" y="186.5" fill="#9c9c9c" font-size="11" text-anchor="end">Brilliance, R9700</text>
+<path d="M270.0,166.0 H598.9 Q602.9,166.0 602.9,170.0 V180.0 Q602.9,184.0 598.9,184.0 H270.0 Z" fill="#e76624"/>
+<text x="608.9" y="181" fill="#efefef" font-size="12">63</text>
+<text x="260" y="211.5" fill="#efefef" font-size="13" text-anchor="end">Qwen4-35B-A3B</text>
+<text x="260" y="226.5" fill="#9c9c9c" font-size="11" text-anchor="end">llama.cpp Vulkan, R9700</text>
+<path d="M270.0,206.0 H556.1 Q560.1,206.0 560.1,210.0 V220.0 Q560.1,224.0 556.1,224.0 H270.0 Z" fill="#e76624"/>
+<text x="566.1" y="221" fill="#efefef" font-size="12">55</text>
+<text x="260" y="251.5" fill="#efefef" font-size="13" text-anchor="end">Qwen4-35B-A3B</text>
+<text x="260" y="266.5" fill="#9c9c9c" font-size="11" text-anchor="end">llama.cpp ROCm, R9700</text>
+<path d="M270.0,246.0 H554.8 Q558.8,246.0 558.8,250.0 V260.0 Q558.8,264.0 554.8,264.0 H270.0 Z" fill="#e76624"/>
+<text x="564.8" y="261" fill="#efefef" font-size="12">55</text>
+<text x="260" y="291.5" fill="#efefef" font-size="13" text-anchor="end">Qwen4-35B-A3B</text>
+<text x="260" y="306.5" fill="#9c9c9c" font-size="11" text-anchor="end">llama.cpp CUDA, RTX 3090</text>
+<path d="M270.0,286.0 H438.0 Q442.0,286.0 442.0,290.0 V300.0 Q442.0,304.0 438.0,304.0 H270.0 Z" fill="#00a888"/>
+<text x="448.0" y="301" fill="#efefef" font-size="12">33</text>
+<text x="260" y="331.5" fill="#efefef" font-size="13" text-anchor="end">Qwen4-35B-A3B</text>
+<text x="260" y="346.5" fill="#9c9c9c" font-size="11" text-anchor="end">Brilliance, R9700</text>
+<path d="M270.0,326.0 H335.0 Q339.0,326.0 339.0,330.0 V340.0 Q339.0,344.0 335.0,344.0 H270.0 Z" fill="#e76624"/>
+<text x="345.0" y="341" fill="#efefef" font-size="12">13</text>
+<text x="20" y="396" fill="#9c9c9c" font-size="11">Mean of 2 runs, prefix caching defeated. Quants as in the heat map above.</text>
+</svg>
