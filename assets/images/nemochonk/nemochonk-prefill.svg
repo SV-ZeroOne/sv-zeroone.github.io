@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" role="img" aria-labelledby="pt pd" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="pt">Prefill speed against prompt length</title>
+<desc id="pd">Line chart of prompt tokens processed per second at prompt lengths of 1.5K, 6K, 12K, 24K and 48K tokens. For comparison, Qwen4 35B-A3B on one R9700 with Brilliance: 8664, 10317, 10584, 10615 and 10636. NemoChonk Nano with Brilliance on two R9700s: 6452, 6818, 6650, 6274 and 5327. On one R9700: 1266, 1980, 2420, 3181 and 3376. llama.cpp on two cards: 1179, 1388, 1352, 1294 and 1186. llama.cpp on one card: 1252, 1420, 1423, 1386 and 1297.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="450.0" rx="8" fill="#191919"/>
+<text x="20.0" y="30.0" fill="#efefef" font-size="16" text-anchor="start" font-weight="600">Prefill speed against prompt length</text>
+<text x="20.0" y="50.0" fill="#9c9c9c" font-size="12" text-anchor="start">Prompt tokens per second, empty prefix cache. Higher is better.</text>
+<rect x="20.0" y="62.0" width="10.0" height="10.0" rx="2" fill="#e76624"/>
+<text x="35.0" y="71.0" fill="#9c9c9c" font-size="12" text-anchor="start">NemoChonk, Brilliance</text>
+<rect x="190.0" y="62.0" width="10.0" height="10.0" rx="2" fill="#338ced"/>
+<text x="205.0" y="71.0" fill="#9c9c9c" font-size="12" text-anchor="start">NemoChonk, llama.cpp</text>
+<rect x="360.0" y="62.0" width="10.0" height="10.0" rx="2" fill="#00a888"/>
+<text x="375.0" y="71.0" fill="#9c9c9c" font-size="12" text-anchor="start">Qwen4 35B-A3B</text>
+<line x1="495" y1="67" x2="523" y2="67" stroke="#9c9c9c" stroke-width="2"/>
+<text x="529.0" y="71.0" fill="#9c9c9c" font-size="12" text-anchor="start">two cards</text>
+<line x1="600" y1="67" x2="628" y2="67" stroke="#9c9c9c" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="634.0" y="71.0" fill="#9c9c9c" font-size="12" text-anchor="start">one card</text>
+<line x1="70" y1="360.0" x2="590" y2="360.0" stroke="#474747"/>
+<text x="62.0" y="364.0" fill="#9c9c9c" font-size="11" text-anchor="end">0</text>
+<line x1="70" y1="335.6" x2="590" y2="335.6" stroke="#303030"/>
+<line x1="70" y1="311.3" x2="590" y2="311.3" stroke="#303030"/>
+<text x="62.0" y="315.3" fill="#9c9c9c" font-size="11" text-anchor="end">2,000</text>
+<line x1="70" y1="286.9" x2="590" y2="286.9" stroke="#303030"/>
+<line x1="70" y1="262.5" x2="590" y2="262.5" stroke="#303030"/>
+<text x="62.0" y="266.5" fill="#9c9c9c" font-size="11" text-anchor="end">4,000</text>
+<line x1="70" y1="238.2" x2="590" y2="238.2" stroke="#303030"/>
+<line x1="70" y1="213.8" x2="590" y2="213.8" stroke="#303030"/>
+<text x="62.0" y="217.8" fill="#9c9c9c" font-size="11" text-anchor="end">6,000</text>
+<line x1="70" y1="189.5" x2="590" y2="189.5" stroke="#303030"/>
+<line x1="70" y1="165.1" x2="590" y2="165.1" stroke="#303030"/>
+<text x="62.0" y="169.1" fill="#9c9c9c" font-size="11" text-anchor="end">8,000</text>
+<line x1="70" y1="140.7" x2="590" y2="140.7" stroke="#303030"/>
+<line x1="70" y1="116.4" x2="590" y2="116.4" stroke="#303030"/>
+<text x="62.0" y="120.4" fill="#9c9c9c" font-size="11" text-anchor="end">10,000</text>
+<line x1="70" y1="92.0" x2="590" y2="92.0" stroke="#303030"/>
+<text x="70.0" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="middle">1.5K</text>
+<text x="277.1" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="middle">6K</text>
+<text x="380.8" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="middle">12K</text>
+<text x="485.3" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="middle">24K</text>
+<text x="590.0" y="378.0" fill="#9c9c9c" font-size="11" text-anchor="middle">48K</text>
+<text x="590.0" y="394.0" fill="#9c9c9c" font-size="11" text-anchor="end">prompt length, tokens (log scale)</text>
+<polyline points="70.0,148.9 277.1,108.6 380.8,102.1 485.3,101.4 590.0,100.9" fill="none" stroke="#00a888" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="148.9" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="277.1" cy="108.6" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="380.8" cy="102.1" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="485.3" cy="101.4" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="590.0" cy="100.9" r="4" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<polyline points="70.0,202.8 277.1,193.9 380.8,198.0 485.3,207.1 590.0,230.2" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="70.0" cy="202.8" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="277.1" cy="193.9" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="380.8" cy="198.0" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="485.3" cy="207.1" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="590.0" cy="230.2" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<polyline points="70.0,329.2 277.1,311.8 380.8,301.0 485.3,282.5 590.0,277.7" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="329.2" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="277.1" cy="311.8" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="380.8" cy="301.0" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="485.3" cy="282.5" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<circle cx="590.0" cy="277.7" r="4" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<polyline points="70.0,331.3 277.1,326.2 380.8,327.1 485.3,328.5 590.0,331.1" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="70.0" cy="331.3" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="277.1" cy="326.2" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="380.8" cy="327.1" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="485.3" cy="328.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="590.0" cy="331.1" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<polyline points="70.0,329.5 277.1,325.4 380.8,325.3 485.3,326.2 590.0,328.4" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="329.5" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="277.1" cy="325.4" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="380.8" cy="325.3" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="485.3" cy="326.2" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<circle cx="590.0" cy="328.4" r="4" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="602.0" y="98.9" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">Qwen4 35B-A3B, 1 card</text>
+<text x="602.0" y="113.9" fill="#9c9c9c" font-size="12" text-anchor="start">10,636</text>
+<text x="602.0" y="228.2" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">Brilliance, 2 cards</text>
+<text x="602.0" y="243.2" fill="#9c9c9c" font-size="12" text-anchor="start">5,327</text>
+<text x="602.0" y="275.7" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">Brilliance, 1 card</text>
+<text x="602.0" y="290.7" fill="#9c9c9c" font-size="12" text-anchor="start">3,376</text>
+<text x="602.0" y="327.8" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">llama.cpp, 1 or 2</text>
+<text x="602.0" y="342.8" fill="#9c9c9c" font-size="12" text-anchor="start">1,186 to 1,297</text>
+<text x="78.0" y="170.9" fill="#9c9c9c" font-size="12" text-anchor="start">8,664</text>
+<text x="78.0" y="192.8" fill="#9c9c9c" font-size="12" text-anchor="start">6,452</text>
+<text x="78.0" y="351.2" fill="#9c9c9c" font-size="12" text-anchor="start">1,266</text>
+<text x="20.0" y="423.0" fill="#9c9c9c" font-size="11" text-anchor="start">BetterBench prefill sweep, full runs at temp 0.7. NemoChonk: Brilliance with 2 drafts (drafting off is 5-7% faster); llama.cpp</text>
+<text x="20.0" y="438.0" fill="#9c9c9c" font-size="11" text-anchor="start">IQ2_XXS on one card, MXFP4 on two. Qwen4: my production server, 19 Dec, Brilliance 2026.12.18.</text>
+</svg>

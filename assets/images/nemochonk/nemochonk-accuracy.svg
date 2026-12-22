@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 528" width="760" height="528" role="img" aria-labelledby="at ad" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="at">Thinking tokens on the 10 very hard problems</title>
+<desc id="ad">Dot chart, one row per problem, hardest first, with the share of 32 frontier models&#x27; attempts that were right. Each dot is the thinking tokens one model used to reach a correct answer, on a scale to 100K. AIME 2026 #15 (19%): Qwen4 still thinking at 100K, Glimmer 25K, NemoChonk 69K. HMMT Feb 2026 #20 (21%): Qwen4 still thinking at 100K, Glimmer 17K, NemoChonk 51K. HMMT Feb 2026 #17 (37%): Qwen4 41K, Glimmer 14K, NemoChonk 30K. HMMT Feb 2026 #31 (58%): Qwen4 16K, Glimmer 9K, NemoChonk 13K. HMMT Feb 2026 #7 (58%): Qwen4 66K, Glimmer 52K, NemoChonk 22K. AIME 2026 #30 (60%): Qwen4 28K, Glimmer 16K, NemoChonk 40K. HMMT Feb 2026 #33 (64%): Qwen4 still thinking at 100K, Glimmer 30K, NemoChonk 31K. AIME 2026 #29 (84%): Qwen4 71K, Glimmer 14K, NemoChonk 18K. AIME 2026 #10 (88%): Qwen4 6K, Glimmer 8K, NemoChonk 11K. AIME 2026 #14 (92%): Qwen4 32K, Glimmer 3K, NemoChonk 3K. Totals: Qwen4 7 of 10 with 561K tokens, Glimmer 10 of 10 with 188K, NemoChonk 10 of 10 with 288K.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="528.0" rx="8" fill="#191919"/>
+<text x="20.0" y="30.0" fill="#efefef" font-size="16" text-anchor="start" font-weight="600">Thinking tokens on the 10 very hard problems</text>
+<text x="20.0" y="50.0" fill="#9c9c9c" font-size="12" text-anchor="start">AIME and HMMT February 2026, one R9700 each, Brilliance, reasoning_effort high, up to 100K tokens a reply.</text>
+<circle cx="26" cy="76" r="6" fill="#00a888"/>
+<text x="38.0" y="80.0" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">Qwen4 35B-A3B</text>
+<text x="38.0" y="96.0" fill="#9c9c9c" font-size="12" text-anchor="start">7/10 solved, 561K tokens</text>
+<circle cx="262" cy="76" r="6" fill="#d28e05"/>
+<text x="274.0" y="80.0" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">Muse Glimmer 1.5 30B</text>
+<text x="274.0" y="96.0" fill="#9c9c9c" font-size="12" text-anchor="start">10/10 solved, 188K tokens</text>
+<circle cx="498" cy="76" r="6" fill="#e76624"/>
+<text x="510.0" y="80.0" fill="#efefef" font-size="12" text-anchor="start" font-weight="600">NemoChonk Nano 95B</text>
+<text x="510.0" y="96.0" fill="#9c9c9c" font-size="12" text-anchor="start">10/10 solved, 288K tokens</text>
+<line x1="260.0" y1="124" x2="260.0" y2="446" stroke="#303030"/>
+<text x="260.0" y="462.0" fill="#9c9c9c" font-size="11" text-anchor="middle">0</text>
+<line x1="375.0" y1="124" x2="375.0" y2="446" stroke="#303030"/>
+<text x="375.0" y="462.0" fill="#9c9c9c" font-size="11" text-anchor="middle">25K</text>
+<line x1="490.0" y1="124" x2="490.0" y2="446" stroke="#303030"/>
+<text x="490.0" y="462.0" fill="#9c9c9c" font-size="11" text-anchor="middle">50K</text>
+<line x1="605.0" y1="124" x2="605.0" y2="446" stroke="#303030"/>
+<text x="605.0" y="462.0" fill="#9c9c9c" font-size="11" text-anchor="middle">75K</text>
+<line x1="720.0" y1="124" x2="720.0" y2="446" stroke="#303030"/>
+<text x="720.0" y="462.0" fill="#9c9c9c" font-size="11" text-anchor="middle">100K</text>
+<line x1="407.2" y1="124" x2="407.2" y2="446" stroke="#9c9c9c" stroke-dasharray="3 3"/>
+<text x="407.2" y="118.0" fill="#9c9c9c" font-size="11" text-anchor="middle">first cap, 32K</text>
+<text x="720.0" y="118.0" fill="#9c9c9c" font-size="11" text-anchor="middle">cap, 100K</text>
+<text x="246.0" y="118.0" fill="#9c9c9c" font-size="11" text-anchor="end">frontier</text>
+<text x="490.0" y="480.0" fill="#9c9c9c" font-size="11" text-anchor="middle">thinking tokens to a correct answer</text>
+<text x="20.0" y="136.0" fill="#efefef" font-size="12" text-anchor="start">AIME 2026 #15</text>
+<text x="246.0" y="136.0" fill="#9c9c9c" font-size="12" text-anchor="end">19%</text>
+<circle cx="720.0" cy="125.0" r="4.5" fill="#191919" stroke="#00a888" stroke-width="2"/>
+<circle cx="375.0" cy="132.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="577.4" cy="139.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="168.0" fill="#efefef" font-size="12" text-anchor="start">HMMT Feb 2026 #20</text>
+<text x="246.0" y="168.0" fill="#9c9c9c" font-size="12" text-anchor="end">21%</text>
+<circle cx="720.0" cy="157.0" r="4.5" fill="#191919" stroke="#00a888" stroke-width="2"/>
+<circle cx="338.2" cy="164.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="494.6" cy="171.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="200.0" fill="#efefef" font-size="12" text-anchor="start">HMMT Feb 2026 #17</text>
+<text x="246.0" y="200.0" fill="#9c9c9c" font-size="12" text-anchor="end">37%</text>
+<circle cx="448.6" cy="189.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="324.4" cy="196.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="398.0" cy="203.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="232.0" fill="#efefef" font-size="12" text-anchor="start">HMMT Feb 2026 #31</text>
+<text x="246.0" y="232.0" fill="#9c9c9c" font-size="12" text-anchor="end">58%</text>
+<circle cx="333.6" cy="221.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="301.4" cy="228.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="319.8" cy="235.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="264.0" fill="#efefef" font-size="12" text-anchor="start">HMMT Feb 2026 #7</text>
+<text x="246.0" y="264.0" fill="#9c9c9c" font-size="12" text-anchor="end">58%</text>
+<circle cx="563.6" cy="253.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="499.2" cy="260.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="361.2" cy="267.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="296.0" fill="#efefef" font-size="12" text-anchor="start">AIME 2026 #30</text>
+<text x="246.0" y="296.0" fill="#9c9c9c" font-size="12" text-anchor="end">60%</text>
+<circle cx="388.8" cy="285.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="333.6" cy="292.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="444.0" cy="299.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="328.0" fill="#efefef" font-size="12" text-anchor="start">HMMT Feb 2026 #33</text>
+<text x="246.0" y="328.0" fill="#9c9c9c" font-size="12" text-anchor="end">64%</text>
+<circle cx="720.0" cy="317.0" r="4.5" fill="#191919" stroke="#00a888" stroke-width="2"/>
+<circle cx="398.0" cy="324.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="402.6" cy="331.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="360.0" fill="#efefef" font-size="12" text-anchor="start">AIME 2026 #29</text>
+<text x="246.0" y="360.0" fill="#9c9c9c" font-size="12" text-anchor="end">84%</text>
+<circle cx="586.6" cy="349.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="324.4" cy="356.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="342.8" cy="363.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="392.0" fill="#efefef" font-size="12" text-anchor="start">AIME 2026 #10</text>
+<text x="246.0" y="392.0" fill="#9c9c9c" font-size="12" text-anchor="end">88%</text>
+<circle cx="287.6" cy="381.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="296.8" cy="388.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="310.6" cy="395.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="424.0" fill="#efefef" font-size="12" text-anchor="start">AIME 2026 #14</text>
+<text x="246.0" y="424.0" fill="#9c9c9c" font-size="12" text-anchor="end">92%</text>
+<circle cx="407.2" cy="413.0" r="4.5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<circle cx="273.8" cy="420.0" r="4.5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<circle cx="273.8" cy="427.0" r="4.5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="20.0" y="502.0" fill="#9c9c9c" font-size="11" text-anchor="start">Hollow ring = still thinking at 100K, counted wrong (Qwen4, three times). No model gave a wrong final answer.</text>
+<text x="20.0" y="517.0" fill="#9c9c9c" font-size="11" text-anchor="start">Frontier = share of 32 frontier models&#x27; attempts that were right, from MathArena.</text>
+</svg>

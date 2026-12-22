@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family='Monaco, "Lucida Console", Consolas, "Courier New", monospace'>
+<title id="t">NemoChonk Nano 95B-A7B on one and two Radeon R9700s</title>
+<desc id="d">A block diagram. Mistral 5 NemoChonk Nano 95B-A7B feeds four lanes, each an engine on one or two Radeon AI PRO R9700 cards, with its decode speed for one request. Brilliance with our own MTP file and three drafts on two cards: 165.7 tokens per second. Brilliance without drafting on two cards: 94.5. Brilliance with MTP on one card: 90.5. llama.cpp Vulkan with a 2-bit GGUF on one card: 84.0. Three figures below: MTP adds 75% on two cards, a decode step takes about 22 ms on one card, and two cards read short prompts 5 times as fast as one.</desc>
+<style>.tok{animation:flow linear infinite}@keyframes flow{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}.glow{animation:glow 3s ease-in-out infinite}@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b5e853" stroke-opacity=".05"/></pattern><radialGradient id="v" cx="50%" cy="45%" r="75%"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient></defs>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="#0e100e"/>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="url(#g)"/>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="url(#v)"/>
+<text x="40.0" y="40.0" fill="#b5e853" font-size="14" text-anchor="start" letter-spacing="2">MISTRAL 5 NEMOCHONK NANO  //  R9700 BENCHMARK</text>
+<text x="40.0" y="76.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">A 95B model on one and two R9700s</text>
+<text x="40.0" y="102.0" fill="#9c9c9c" font-size="15" text-anchor="start">Decode tokens per second, one request. Uncensored build, Windows 11.</text>
+<rect x="905.0" y="28.0" width="14.0" height="14.0" rx="3" fill="#e76624"/>
+<text x="927.0" y="40.0" fill="#9c9c9c" font-size="14" text-anchor="start">Brilliance</text>
+<rect x="1045.0" y="28.0" width="14.0" height="14.0" rx="3" fill="#338ced"/>
+<text x="1067.0" y="40.0" fill="#9c9c9c" font-size="14" text-anchor="start">llama.cpp</text>
+<rect x="40.0" y="128.0" width="220.0" height="334.0" rx="8" fill="#171a17" stroke="#b5e853" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="60.0" y="178.0" fill="#efefef" font-size="28" text-anchor="start" font-weight="700">NemoChonk</text>
+<text x="60.0" y="206.0" fill="#9c9c9c" font-size="18" text-anchor="start">Nano 95B-A7B</text>
+<line x1="60" y1="226" x2="240" y2="226" stroke="#474747"/>
+<text x="60.0" y="256.0" fill="#efefef" font-size="14" text-anchor="start">512 experts,</text>
+<text x="60.0" y="275.0" fill="#9c9c9c" font-size="14" text-anchor="start">10 + 1 shared a token</text>
+<text x="60.0" y="314.0" fill="#efefef" font-size="14" text-anchor="start">hybrid SSM + 8</text>
+<text x="60.0" y="333.0" fill="#9c9c9c" font-size="14" text-anchor="start">attention layers</text>
+<text x="60.0" y="372.0" fill="#efefef" font-size="14" text-anchor="start">built-in draft</text>
+<text x="60.0" y="391.0" fill="#9c9c9c" font-size="14" text-anchor="start">head (MTP)</text>
+<text x="60.0" y="444.0" fill="#b5e853" font-size="14" text-anchor="start">~7B used a token</text>
+<rect x="292.0" y="123.0" width="888.0" height="86.0" rx="10" fill="#b5e853" fill-opacity=".06" stroke="#b5e853" stroke-opacity=".7" class="glow"/>
+<line x1="260" y1="166.0" x2="300" y2="166.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="166.0" x2="580" y2="166.0" stroke="#474747" stroke-width="2"/>
+<line x1="780" y1="166.0" x2="810" y2="166.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="128.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="161.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Brilliance</text>
+<text x="318.0" y="184.0" fill="#9c9c9c" font-size="13" text-anchor="start">our .rad + MTP, 3 drafts</text>
+<rect x="580.0" y="128.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<rect x="580.0" y="128.0" width="6.0" height="76.0" rx="3" fill="#474747"/>
+<text x="602.0" y="161.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">2 x R9700</text>
+<text x="602.0" y="184.0" fill="#9c9c9c" font-size="13" text-anchor="start">64 GB VRAM</text>
+<clipPath id="c0"><path d="M810.0,152.0 H1007.2 Q1012.2,152.0 1012.2,157.0 V175.0 Q1012.2,180.0 1007.2,180.0 H810.0 Z" fill="#fff"/></clipPath>
+<path d="M810.0,152.0 H1007.2 Q1012.2,152.0 1012.2,157.0 V175.0 Q1012.2,180.0 1007.2,180.0 H810.0 Z" fill="#e76624"/>
+<line x1="770" y1="166.0" x2="1052.2" y2="166.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c0)" class="tok" style="animation-duration:0.402s"/>
+<text x="1024.2" y="176.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">165.7</text>
+<text x="1122.2" y="176.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<line x1="260" y1="252.0" x2="300" y2="252.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="252.0" x2="580" y2="252.0" stroke="#474747" stroke-width="2"/>
+<line x1="780" y1="252.0" x2="810" y2="252.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="214.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="247.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Brilliance</text>
+<text x="318.0" y="270.0" fill="#9c9c9c" font-size="13" text-anchor="start">no drafting</text>
+<rect x="580.0" y="214.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<rect x="580.0" y="214.0" width="6.0" height="76.0" rx="3" fill="#474747"/>
+<text x="602.0" y="247.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">2 x R9700</text>
+<text x="602.0" y="270.0" fill="#9c9c9c" font-size="13" text-anchor="start">64 GB VRAM</text>
+<clipPath id="c1"><path d="M810.0,238.0 H920.3 Q925.3,238.0 925.3,243.0 V261.0 Q925.3,266.0 920.3,266.0 H810.0 Z" fill="#fff"/></clipPath>
+<path d="M810.0,238.0 H920.3 Q925.3,238.0 925.3,243.0 V261.0 Q925.3,266.0 920.3,266.0 H810.0 Z" fill="#e76624"/>
+<line x1="770" y1="252.0" x2="965.3" y2="252.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c1)" class="tok" style="animation-duration:0.705s"/>
+<text x="937.3" y="262.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">94.5</text>
+<text x="1017.3" y="262.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<line x1="260" y1="338.0" x2="300" y2="338.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="338.0" x2="580" y2="338.0" stroke="#474747" stroke-width="2"/>
+<line x1="780" y1="338.0" x2="810" y2="338.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="300.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="333.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Brilliance</text>
+<text x="318.0" y="356.0" fill="#9c9c9c" font-size="13" text-anchor="start">our .rad + MTP, 2 drafts</text>
+<rect x="580.0" y="300.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<rect x="580.0" y="300.0" width="6.0" height="76.0" rx="3" fill="#474747"/>
+<text x="602.0" y="333.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">1 x R9700</text>
+<text x="602.0" y="356.0" fill="#9c9c9c" font-size="13" text-anchor="start">32 GB + 40 GiB RAM</text>
+<clipPath id="c2"><path d="M810.0,324.0 H915.4 Q920.4,324.0 920.4,329.0 V347.0 Q920.4,352.0 915.4,352.0 H810.0 Z" fill="#fff"/></clipPath>
+<path d="M810.0,324.0 H915.4 Q920.4,324.0 920.4,329.0 V347.0 Q920.4,352.0 915.4,352.0 H810.0 Z" fill="#e76624"/>
+<line x1="770" y1="338.0" x2="960.4" y2="338.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c2)" class="tok" style="animation-duration:0.737s"/>
+<text x="932.4" y="348.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">90.5</text>
+<text x="1012.4" y="348.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<line x1="260" y1="424.0" x2="300" y2="424.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="424.0" x2="580" y2="424.0" stroke="#474747" stroke-width="2"/>
+<line x1="780" y1="424.0" x2="810" y2="424.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="386.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<text x="318.0" y="419.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">llama.cpp Vulkan</text>
+<text x="318.0" y="442.0" fill="#9c9c9c" font-size="13" text-anchor="start">2-bit IQ2_XXS GGUF</text>
+<rect x="580.0" y="386.0" width="200.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<rect x="580.0" y="386.0" width="6.0" height="76.0" rx="3" fill="#474747"/>
+<text x="602.0" y="419.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">1 x R9700</text>
+<text x="602.0" y="442.0" fill="#9c9c9c" font-size="13" text-anchor="start">32 GB VRAM</text>
+<clipPath id="c3"><path d="M810.0,410.0 H907.5 Q912.5,410.0 912.5,415.0 V433.0 Q912.5,438.0 907.5,438.0 H810.0 Z" fill="#fff"/></clipPath>
+<path d="M810.0,410.0 H907.5 Q912.5,410.0 912.5,415.0 V433.0 Q912.5,438.0 907.5,438.0 H810.0 Z" fill="#338ced"/>
+<line x1="770" y1="424.0" x2="952.5" y2="424.0" stroke="#fff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c3)" class="tok" style="animation-duration:0.794s"/>
+<text x="924.5" y="434.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">84.0</text>
+<text x="1004.5" y="434.0" fill="#9c9c9c" font-size="14" text-anchor="start">tok/s</text>
+<rect x="40.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="60.0" y="550.0" fill="#b5e853" font-size="36" text-anchor="start" font-weight="700">+75%</text>
+<text x="190.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">from MTP on two cards,</text>
+<text x="190.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">after converting our own</text>
+<text x="190.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">file (5.8 min, CPU only)</text>
+<rect x="420.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="440.0" y="550.0" fill="#b5e853" font-size="36" text-anchor="start" font-weight="700">22 ms</text>
+<text x="570.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">per decode step on one</text>
+<text x="570.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">card: the ceiling near</text>
+<text x="570.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">90 tok/s on Windows</text>
+<rect x="800.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="820.0" y="550.0" fill="#b5e853" font-size="36" text-anchor="start" font-weight="700">5x</text>
+<text x="950.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">faster prefill on two</text>
+<text x="950.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">cards for short prompts:</text>
+<text x="950.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">6,450 vs 1,270 tok/s</text>
+<text x="40.0" y="614.0" fill="#9c9c9c" font-size="12" text-anchor="start">BetterBench decode-only, greedy, 5 passes a category. Brilliance 2026.12.20, llama.cpp b13565. 21 December 2026.</text>
+</svg>
