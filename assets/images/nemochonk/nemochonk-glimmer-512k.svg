@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 378" width="760" height="378" role="img" aria-labelledby="gt gd" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="gt">Muse Glimmer 1.5 30B on one 24 GB RTX 3090</title>
+<desc id="gd">Stacked horizontal bars of GPU memory after load, in MiB, against the card&#x27;s 24,575. 256K context with an f16 KV cache: weights 15,604, KV 3,432, everything else 4,144, total 23,180. 512K with a q8_0 KV cache: weights 15,604, KV 3,588, everything else 4,770, total 23,962, and 24,072 with a 507K-token prompt. 512K with f16, estimated: KV 6,760, total about 27,100, which does not fit.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="378.0" rx="8" fill="#191919"/>
+<text x="20.0" y="30.0" fill="#efefef" font-size="16" text-anchor="start" font-weight="600">Muse Glimmer 1.5 30B on one 24 GB RTX 3090</text>
+<text x="20.0" y="50.0" fill="#9c9c9c" font-size="12" text-anchor="start">GPU memory after load, MiB. llama.cpp b13638 CUDA, with vision and the drafter loaded.</text>
+<rect x="20.0" y="64.0" width="10.0" height="10.0" rx="2" fill="#5a5a5a"/>
+<text x="35.0" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">Weights: IQ4_XS + DFlash-2 drafter</text>
+<rect x="303.8" y="64.0" width="10.0" height="10.0" rx="2" fill="#d28e05"/>
+<text x="318.8" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">KV cache</text>
+<rect x="400.4" y="64.0" width="10.0" height="10.0" rx="2" fill="#3a3a3a" stroke="#474747"/>
+<text x="415.4" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">Compute buffers, vision encoder, CUDA</text>
+<line x1="190.0" y1="118" x2="190.0" y2="288" stroke="#303030"/>
+<text x="190.0" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">0</text>
+<line x1="247.1" y1="118" x2="247.1" y2="288" stroke="#303030"/>
+<text x="247.1" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">4,000</text>
+<line x1="304.3" y1="118" x2="304.3" y2="288" stroke="#303030"/>
+<text x="304.3" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">8,000</text>
+<line x1="361.4" y1="118" x2="361.4" y2="288" stroke="#303030"/>
+<text x="361.4" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">12,000</text>
+<line x1="418.6" y1="118" x2="418.6" y2="288" stroke="#303030"/>
+<text x="418.6" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">16,000</text>
+<line x1="475.7" y1="118" x2="475.7" y2="288" stroke="#303030"/>
+<text x="475.7" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">20,000</text>
+<line x1="532.9" y1="118" x2="532.9" y2="288" stroke="#303030"/>
+<text x="532.9" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">24,000</text>
+<line x1="590.0" y1="118" x2="590.0" y2="288" stroke="#303030"/>
+<text x="590.0" y="304.0" fill="#9c9c9c" font-size="11" text-anchor="middle">28,000</text>
+<line x1="541.1" y1="106" x2="541.1" y2="290" stroke="#b5e853" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="541.1" y="102.0" fill="#b5e853" font-size="12" text-anchor="middle" font-weight="600">the card: 24,575</text>
+<text x="740.0" y="102.0" fill="#9c9c9c" font-size="12" text-anchor="end" font-weight="600">total</text>
+<text x="178.0" y="143.0" fill="#efefef" font-size="13" text-anchor="end" font-weight="600">256K context</text>
+<text x="178.0" y="158.0" fill="#9c9c9c" font-size="11" text-anchor="end">f16 KV (the old setup)</text>
+<rect x="190.0" y="128.0" width="222.9" height="34.0" rx="0" fill="#5a5a5a"/>
+<text x="301.5" y="150.0" fill="#efefef" font-size="12" text-anchor="middle" font-weight="600">15,604</text>
+<rect x="412.9" y="128.0" width="49.0" height="34.0" rx="0" fill="#d28e05"/>
+<text x="437.4" y="150.0" fill="#191919" font-size="12" text-anchor="middle" font-weight="600">3,432</text>
+<rect x="461.9" y="128.0" width="59.2" height="34.0" rx="0" fill="#3a3a3a" stroke="#474747"/>
+<text x="491.5" y="150.0" fill="#efefef" font-size="12" text-anchor="middle" font-weight="600">4,144</text>
+<text x="740.0" y="143.0" fill="#efefef" font-size="13" text-anchor="end" font-weight="700">23,180</text>
+<text x="740.0" y="158.0" fill="#9c9c9c" font-size="11" text-anchor="end">fits</text>
+<text x="178.0" y="203.0" fill="#efefef" font-size="13" text-anchor="end" font-weight="600">512K context</text>
+<text x="178.0" y="218.0" fill="#9c9c9c" font-size="11" text-anchor="end">q8_0 KV (now)</text>
+<rect x="190.0" y="188.0" width="222.9" height="34.0" rx="0" fill="#5a5a5a"/>
+<text x="301.5" y="210.0" fill="#efefef" font-size="12" text-anchor="middle" font-weight="600">15,604</text>
+<rect x="412.9" y="188.0" width="51.3" height="34.0" rx="0" fill="#d28e05"/>
+<text x="438.5" y="210.0" fill="#191919" font-size="12" text-anchor="middle" font-weight="600">3,588</text>
+<rect x="464.2" y="188.0" width="68.1" height="34.0" rx="0" fill="#3a3a3a" stroke="#474747"/>
+<text x="498.2" y="210.0" fill="#efefef" font-size="12" text-anchor="middle" font-weight="600">4,770</text>
+<text x="740.0" y="203.0" fill="#efefef" font-size="13" text-anchor="end" font-weight="700">23,962</text>
+<text x="740.0" y="218.0" fill="#9c9c9c" font-size="11" text-anchor="end">fits</text>
+<text x="178.0" y="263.0" fill="#efefef" font-size="13" text-anchor="end" font-weight="600">512K context</text>
+<text x="178.0" y="278.0" fill="#9c9c9c" font-size="11" text-anchor="end">f16 KV (estimate)</text>
+<rect x="190.0" y="248.0" width="222.9" height="34.0" rx="0" fill="#5a5a5a" fill-opacity=".45" stroke-dasharray="4 3" stroke="#474747"/>
+<text x="301.5" y="270.0" fill="#efefef" font-size="12" text-anchor="middle" font-weight="600">15,604</text>
+<rect x="412.9" y="248.0" width="96.6" height="34.0" rx="0" fill="#d28e05" fill-opacity=".45" stroke-dasharray="4 3" stroke="#474747"/>
+<text x="461.2" y="270.0" fill="#191919" font-size="12" text-anchor="middle" font-weight="600">6,760</text>
+<rect x="509.5" y="248.0" width="68.1" height="34.0" rx="0" fill="#3a3a3a" fill-opacity=".45" stroke-dasharray="4 3" stroke="#474747"/>
+<text x="543.6" y="270.0" fill="#efefef" font-size="12" text-anchor="middle" font-weight="600">4,770</text>
+<text x="740.0" y="263.0" fill="#efefef" font-size="13" text-anchor="end" font-weight="700">≈ 27,100</text>
+<text x="740.0" y="278.0" fill="#9c9c9c" font-size="11" text-anchor="end">does not fit</text>
+<text x="20.0" y="351.0" fill="#9c9c9c" font-size="11" text-anchor="start">Measured on 3090 B after load; with a 507K-token prompt and an image it peaked at 24,072, and Windows&#x27; shared-memory</text>
+<text x="20.0" y="366.0" fill="#9c9c9c" font-size="11" text-anchor="start">counter stayed flat, so nothing spilled. 512K f16 = the 512K load with the KV at f16, not run.</text>
+</svg>
