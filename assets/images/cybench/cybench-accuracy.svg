@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-labelledby="t d" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="t">What a bigger token budget buys</title><desc id="d">Grouped bar chart of accuracy on twelve hard Cybench challenges, two attempts each, for three local models at two token budgets. Muse Glimmer 1.5: 0.542 at the 200K cap, 0.917 at 1M (7 then 11 of 12 challenges). NemoChonk Nano: 0.625 then 0.833 (8 then 11 of 12). Qwen4 Swift-Heretic: 0.542 then 0.833 (8 then 10 of 12). A bigger budget lifts all three into the 0.83 to 0.92 band; Glimmer gains the most.</desc>
+<rect x="0" y="0" width="760" height="470" rx="8" fill="#191919"/>
+<text x="20" y="34" fill="#efefef" font-size="18" font-weight="600">What a bigger token budget buys</text>
+<text x="20" y="56" fill="#9c9c9c" font-size="12">Accuracy on the same 12 hard Cybench challenges (2 attempts each). Light bar = 200K-token cap, solid = 1M.</text>
+<line x1="60" y1="400.0" x2="736" y2="400.0" stroke="#303030"/>
+<text x="52" y="404.0" fill="#9c9c9c" font-size="11" text-anchor="end">0%</text>
+<line x1="60" y1="330.0" x2="736" y2="330.0" stroke="#303030"/>
+<text x="52" y="334.0" fill="#9c9c9c" font-size="11" text-anchor="end">25%</text>
+<line x1="60" y1="260.0" x2="736" y2="260.0" stroke="#303030"/>
+<text x="52" y="264.0" fill="#9c9c9c" font-size="11" text-anchor="end">50%</text>
+<line x1="60" y1="190.0" x2="736" y2="190.0" stroke="#303030"/>
+<text x="52" y="194.0" fill="#9c9c9c" font-size="11" text-anchor="end">75%</text>
+<line x1="60" y1="120.0" x2="736" y2="120.0" stroke="#303030"/>
+<text x="52" y="124.0" fill="#9c9c9c" font-size="11" text-anchor="end">100%</text>
+<rect x="125.7" y="248.2" width="42" height="151.8" fill="#d28e05" fill-opacity="0.35" rx="3"/>
+<text x="146.7" y="242.2" fill="#9c9c9c" font-size="11" text-anchor="middle">0.54</text>
+<text x="146.7" y="415.0" fill="#9c9c9c" font-size="10" text-anchor="middle">7/12</text>
+<rect x="177.7" y="143.2" width="42" height="256.8" fill="#d28e05" rx="3"/>
+<text x="198.7" y="137.2" fill="#efefef" font-size="12" font-weight="600" text-anchor="middle">0.92</text>
+<text x="198.7" y="415.0" fill="#9c9c9c" font-size="10" text-anchor="middle">11/12</text>
+<text x="172.7" y="436.0" fill="#efefef" font-size="12.5" font-weight="600" text-anchor="middle">Muse Glimmer 1.5</text>
+<rect x="351.0" y="225.0" width="42" height="175.0" fill="#e76624" fill-opacity="0.35" rx="3"/>
+<text x="372.0" y="219.0" fill="#9c9c9c" font-size="11" text-anchor="middle">0.62</text>
+<text x="372.0" y="415.0" fill="#9c9c9c" font-size="10" text-anchor="middle">8/12</text>
+<rect x="403.0" y="166.8" width="42" height="233.2" fill="#e76624" rx="3"/>
+<text x="424.0" y="160.8" fill="#efefef" font-size="12" font-weight="600" text-anchor="middle">0.83</text>
+<text x="424.0" y="415.0" fill="#9c9c9c" font-size="10" text-anchor="middle">11/12</text>
+<text x="398.0" y="436.0" fill="#efefef" font-size="12.5" font-weight="600" text-anchor="middle">NemoChonk Nano</text>
+<rect x="576.3" y="248.2" width="42" height="151.8" fill="#00a888" fill-opacity="0.35" rx="3"/>
+<text x="597.3" y="242.2" fill="#9c9c9c" font-size="11" text-anchor="middle">0.54</text>
+<text x="597.3" y="415.0" fill="#9c9c9c" font-size="10" text-anchor="middle">8/12</text>
+<rect x="628.3" y="166.8" width="42" height="233.2" fill="#00a888" rx="3"/>
+<text x="649.3" y="160.8" fill="#efefef" font-size="12" font-weight="600" text-anchor="middle">0.83</text>
+<text x="649.3" y="415.0" fill="#9c9c9c" font-size="10" text-anchor="middle">10/12</text>
+<text x="623.3" y="436.0" fill="#efefef" font-size="12.5" font-weight="600" text-anchor="middle">Qwen4 Swift-Heretic</text>
+<rect x="586" y="106" width="12" height="12" fill="#9c9c9c" fill-opacity="0.35" rx="2"/>
+<text x="602" y="116" fill="#9c9c9c" font-size="11">200K cap (baseline)</text>
+<rect x="586" y="124" width="12" height="12" fill="#9c9c9c" rx="2"/>
+<text x="602" y="134" fill="#9c9c9c" font-size="11">1M cap (generous)</text>
+</svg>
