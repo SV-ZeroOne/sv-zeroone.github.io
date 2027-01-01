@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 768" width="760" height="768" role="img" aria-labelledby="pt pd" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<title id="pt">Prefill speed by prompt length</title>
+<desc id="pd">Dot plot of prompt tokens read per second for Qwen4 35B-A3B on one RTX 3090. A filled dot is the median over repetitions of one text, a hollow ring the first time the server read that text. 8K-token prompt: QEngine 9,734 (first read 2,474), Basalt-Ampere 8,353 (first read 4,779), Strata 6,046 (first read 5,260), llama.cpp 3,761 (first read 3,288). 32K: QEngine 9,833 (first read 3,442), Basalt-Ampere 9,386 (first read 8,541), Strata 6,366 (first read 6,286), llama.cpp 3,799 (first read 3,416). 115K: QEngine 9,300 (first read 4,480), Basalt-Ampere 9,566 (first read 9,729), Strata 5,118 (first read 5,121), llama.cpp 3,476 (first read 3,341). 250K: QEngine 8,599, Basalt-Ampere 9,196, Strata 4,523, llama.cpp 3,089. 500K: QEngine 7,571, Basalt-Ampere 8,384, Strata 3,719, llama.cpp 2,574.</desc>
+<rect x="0.0" y="0.0" width="760.0" height="768.0" rx="8" fill="#191919"/>
+<text x="20.0" y="30.0" fill="#efefef" font-size="16" text-anchor="start" font-weight="600">Prefill speed by prompt length</text>
+<text x="20.0" y="50.0" fill="#9c9c9c" font-size="12" text-anchor="start">Prompt tokens per second, Qwen4 35B-A3B on one RTX 3090, 512K context. Further right is better.</text>
+<rect x="20.0" y="64.0" width="10.0" height="10.0" rx="2" fill="#e76624"/>
+<text x="35.0" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">QEngine</text>
+<rect x="103.2" y="64.0" width="10.0" height="10.0" rx="2" fill="#00a888"/>
+<text x="118.2" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">Basalt-Ampere</text>
+<rect x="226.0" y="64.0" width="10.0" height="10.0" rx="2" fill="#d28e05"/>
+<text x="241.0" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">Strata</text>
+<rect x="302.6" y="64.0" width="10.0" height="10.0" rx="2" fill="#338ced"/>
+<text x="317.6" y="73.0" fill="#9c9c9c" font-size="12" text-anchor="start">llama.cpp</text>
+<circle cx="26" cy="89" r="5" fill="#191919" stroke="#9c9c9c" stroke-width="2"/>
+<text x="38.0" y="93.0" fill="#9c9c9c" font-size="12" text-anchor="start">first time the server reads the text</text>
+<circle cx="268" cy="89" r="5" fill="#9c9c9c"/>
+<text x="280.0" y="93.0" fill="#9c9c9c" font-size="12" text-anchor="start">the same text again (median of the repetitions)</text>
+<line x1="150.0" y1="112" x2="150.0" y2="676" stroke="#303030"/>
+<text x="150.0" y="692.0" fill="#9c9c9c" font-size="11" text-anchor="middle">0</text>
+<line x1="239.5" y1="112" x2="239.5" y2="676" stroke="#303030"/>
+<text x="239.5" y="692.0" fill="#9c9c9c" font-size="11" text-anchor="middle">2,000</text>
+<line x1="329.0" y1="112" x2="329.0" y2="676" stroke="#303030"/>
+<text x="329.0" y="692.0" fill="#9c9c9c" font-size="11" text-anchor="middle">4,000</text>
+<line x1="418.6" y1="112" x2="418.6" y2="676" stroke="#303030"/>
+<text x="418.6" y="692.0" fill="#9c9c9c" font-size="11" text-anchor="middle">6,000</text>
+<line x1="508.1" y1="112" x2="508.1" y2="676" stroke="#303030"/>
+<text x="508.1" y="692.0" fill="#9c9c9c" font-size="11" text-anchor="middle">8,000</text>
+<line x1="597.6" y1="112" x2="597.6" y2="676" stroke="#303030"/>
+<text x="597.6" y="692.0" fill="#9c9c9c" font-size="11" text-anchor="middle">10,000</text>
+<line x1="150" y1="112" x2="150" y2="676" stroke="#474747"/>
+<text x="597.6" y="706.0" fill="#9c9c9c" font-size="11" text-anchor="end">prompt tokens per second</text>
+<text x="20.0" y="131.0" fill="#9c9c9c" font-size="11" text-anchor="start" font-weight="600" letter-spacing="1">8K-TOKEN PROMPT</text>
+<text x="140.0" y="155.0" fill="#efefef" font-size="12" text-anchor="end">QEngine</text>
+<line x1="260.7" y1="151" x2="585.7" y2="151" stroke="#e76624" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="260.7" cy="151" r="5" fill="#191919" stroke="#e76624" stroke-width="2"/>
+<text x="250.7" y="155.0" fill="#9c9c9c" font-size="12" text-anchor="end">2,474</text>
+<circle cx="585.7" cy="151" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="595.7" y="155.0" fill="#efefef" font-size="12" text-anchor="start">9,734</text>
+<text x="140.0" y="175.0" fill="#efefef" font-size="12" text-anchor="end">Basalt-Ampere</text>
+<line x1="363.9" y1="171" x2="523.9" y2="171" stroke="#00a888" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="363.9" cy="171" r="5" fill="#191919" stroke="#00a888" stroke-width="2"/>
+<text x="353.9" y="175.0" fill="#9c9c9c" font-size="12" text-anchor="end">4,779</text>
+<circle cx="523.9" cy="171" r="5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<text x="533.9" y="175.0" fill="#efefef" font-size="12" text-anchor="start">8,353</text>
+<text x="140.0" y="195.0" fill="#efefef" font-size="12" text-anchor="end">Strata</text>
+<line x1="385.4" y1="191" x2="420.6" y2="191" stroke="#d28e05" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="385.4" cy="191" r="5" fill="#191919" stroke="#d28e05" stroke-width="2"/>
+<text x="375.4" y="195.0" fill="#9c9c9c" font-size="12" text-anchor="end">5,260</text>
+<circle cx="420.6" cy="191" r="5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<text x="430.6" y="195.0" fill="#efefef" font-size="12" text-anchor="start">6,046</text>
+<text x="140.0" y="215.0" fill="#efefef" font-size="12" text-anchor="end">llama.cpp</text>
+<line x1="297.2" y1="211" x2="318.3" y2="211" stroke="#338ced" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="297.2" cy="211" r="5" fill="#191919" stroke="#338ced" stroke-width="2"/>
+<text x="287.2" y="215.0" fill="#9c9c9c" font-size="12" text-anchor="end">3,288</text>
+<circle cx="318.3" cy="211" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="328.3" y="215.0" fill="#efefef" font-size="12" text-anchor="start">3,761</text>
+<text x="20.0" y="245.0" fill="#9c9c9c" font-size="11" text-anchor="start" font-weight="600" letter-spacing="1">32K</text>
+<text x="140.0" y="269.0" fill="#efefef" font-size="12" text-anchor="end">QEngine</text>
+<line x1="304.1" y1="265" x2="590.1" y2="265" stroke="#e76624" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="304.1" cy="265" r="5" fill="#191919" stroke="#e76624" stroke-width="2"/>
+<text x="294.1" y="269.0" fill="#9c9c9c" font-size="12" text-anchor="end">3,442</text>
+<circle cx="590.1" cy="265" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="600.1" y="269.0" fill="#efefef" font-size="12" text-anchor="start">9,833</text>
+<text x="140.0" y="289.0" fill="#efefef" font-size="12" text-anchor="end">Basalt-Ampere</text>
+<line x1="532.3" y1="285" x2="570.1" y2="285" stroke="#00a888" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="532.3" cy="285" r="5" fill="#191919" stroke="#00a888" stroke-width="2"/>
+<text x="522.3" y="289.0" fill="#9c9c9c" font-size="12" text-anchor="end">8,541</text>
+<circle cx="570.1" cy="285" r="5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<text x="580.1" y="289.0" fill="#efefef" font-size="12" text-anchor="start">9,386</text>
+<text x="140.0" y="309.0" fill="#efefef" font-size="12" text-anchor="end">Strata</text>
+<circle cx="435.0" cy="305" r="8" fill="#191919" stroke="#d28e05" stroke-width="2"/>
+<circle cx="435.0" cy="305" r="5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<text x="448.0" y="309.0" fill="#efefef" font-size="12" text-anchor="start">6,366</text>
+<text x="140.0" y="329.0" fill="#efefef" font-size="12" text-anchor="end">llama.cpp</text>
+<line x1="302.9" y1="325" x2="320.1" y2="325" stroke="#338ced" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="302.9" cy="325" r="5" fill="#191919" stroke="#338ced" stroke-width="2"/>
+<text x="292.9" y="329.0" fill="#9c9c9c" font-size="12" text-anchor="end">3,416</text>
+<circle cx="320.1" cy="325" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="330.1" y="329.0" fill="#efefef" font-size="12" text-anchor="start">3,799</text>
+<text x="20.0" y="359.0" fill="#9c9c9c" font-size="11" text-anchor="start" font-weight="600" letter-spacing="1">115K</text>
+<text x="140.0" y="383.0" fill="#efefef" font-size="12" text-anchor="end">QEngine</text>
+<line x1="350.5" y1="379" x2="566.3" y2="379" stroke="#e76624" stroke-width="2" stroke-opacity=".55"/>
+<circle cx="350.5" cy="379" r="5" fill="#191919" stroke="#e76624" stroke-width="2"/>
+<text x="340.5" y="383.0" fill="#9c9c9c" font-size="12" text-anchor="end">4,480</text>
+<circle cx="566.3" cy="379" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="576.3" y="383.0" fill="#efefef" font-size="12" text-anchor="start">9,300</text>
+<text x="140.0" y="403.0" fill="#efefef" font-size="12" text-anchor="end">Basalt-Ampere</text>
+<circle cx="578.2" cy="399" r="8" fill="#191919" stroke="#00a888" stroke-width="2"/>
+<circle cx="578.2" cy="399" r="5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<text x="591.2" y="403.0" fill="#efefef" font-size="12" text-anchor="start">9,566</text>
+<text x="140.0" y="423.0" fill="#efefef" font-size="12" text-anchor="end">Strata</text>
+<circle cx="379.1" cy="419" r="8" fill="#191919" stroke="#d28e05" stroke-width="2"/>
+<circle cx="379.1" cy="419" r="5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<text x="392.1" y="423.0" fill="#efefef" font-size="12" text-anchor="start">5,118</text>
+<text x="140.0" y="443.0" fill="#efefef" font-size="12" text-anchor="end">llama.cpp</text>
+<circle cx="305.6" cy="439" r="8" fill="#191919" stroke="#338ced" stroke-width="2"/>
+<circle cx="305.6" cy="439" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="318.6" y="443.0" fill="#efefef" font-size="12" text-anchor="start">3,476</text>
+<text x="20.0" y="473.0" fill="#9c9c9c" font-size="11" text-anchor="start" font-weight="600" letter-spacing="1">250K</text>
+<text x="140.0" y="497.0" fill="#efefef" font-size="12" text-anchor="end">QEngine</text>
+<circle cx="534.9" cy="493" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="544.9" y="497.0" fill="#efefef" font-size="12" text-anchor="start">8,599</text>
+<text x="140.0" y="517.0" fill="#efefef" font-size="12" text-anchor="end">Basalt-Ampere</text>
+<circle cx="561.6" cy="513" r="5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<text x="571.6" y="517.0" fill="#efefef" font-size="12" text-anchor="start">9,196</text>
+<text x="140.0" y="537.0" fill="#efefef" font-size="12" text-anchor="end">Strata</text>
+<circle cx="352.5" cy="533" r="5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<text x="362.5" y="537.0" fill="#efefef" font-size="12" text-anchor="start">4,523</text>
+<text x="140.0" y="557.0" fill="#efefef" font-size="12" text-anchor="end">llama.cpp</text>
+<circle cx="288.3" cy="553" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="298.3" y="557.0" fill="#efefef" font-size="12" text-anchor="start">3,089</text>
+<text x="20.0" y="587.0" fill="#9c9c9c" font-size="11" text-anchor="start" font-weight="600" letter-spacing="1">500K</text>
+<text x="140.0" y="611.0" fill="#efefef" font-size="12" text-anchor="end">QEngine</text>
+<circle cx="488.9" cy="607" r="5" fill="#e76624" stroke="#191919" stroke-width="2"/>
+<text x="498.9" y="611.0" fill="#efefef" font-size="12" text-anchor="start">7,571</text>
+<text x="140.0" y="631.0" fill="#efefef" font-size="12" text-anchor="end">Basalt-Ampere</text>
+<circle cx="525.3" cy="627" r="5" fill="#00a888" stroke="#191919" stroke-width="2"/>
+<text x="535.3" y="631.0" fill="#efefef" font-size="12" text-anchor="start">8,384</text>
+<text x="140.0" y="651.0" fill="#efefef" font-size="12" text-anchor="end">Strata</text>
+<circle cx="316.5" cy="647" r="5" fill="#d28e05" stroke="#191919" stroke-width="2"/>
+<text x="326.5" y="651.0" fill="#efefef" font-size="12" text-anchor="start">3,719</text>
+<text x="140.0" y="671.0" fill="#efefef" font-size="12" text-anchor="end">llama.cpp</text>
+<circle cx="265.2" cy="667" r="5" fill="#338ced" stroke="#191919" stroke-width="2"/>
+<text x="275.2" y="671.0" fill="#efefef" font-size="12" text-anchor="start">2,574</text>
+<text x="20.0" y="728.0" fill="#9c9c9c" font-size="11" text-anchor="start">8K to 115K: three requests each, the first is the ring (a ring around the dot: no difference). 250K and 500K are the</text>
+<text x="20.0" y="743.0" fill="#9c9c9c" font-size="11" text-anchor="start">115K file repeated, so their text was not new; two requests each. Client-side timing. Each engine ran alone on the</text>
+<text x="20.0" y="758.0" fill="#9c9c9c" font-size="11" text-anchor="start">card, the other RTX 3090 idle. llama.cpp: b13638 CUDA, the same GGUF as Strata.</text>
+</svg>

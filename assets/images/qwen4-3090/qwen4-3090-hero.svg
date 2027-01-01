@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="ht hd" font-family='Monaco, "Lucida Console", Consolas, "Courier New", monospace'>
+<title id="ht">Qwen4 35B-A3B at 512K context on one RTX 3090, three engines</title>
+<desc id="hd">A block diagram. Qwen4 35B-A3B feeds four lanes, each an engine on one RTX 3090 with its weights, its context size and its decode speed on code and on prose, in tokens per second. QEngine, Unbound v2.0, 4-bit A-KF, 512K context: 296 on code, 137 on prose. Basalt-Ampere, abliterated, NVFP4 pack, 512K context: 341 on code, 234 on prose. Strata, abliterated, 3-bit GGUF, 512K context: 387 on code, 256 on prose. llama.cpp, same 3-bit GGUF as Strata, 512K context: 169 on code, 136 on prose. Three figures below: about twice llama.cpp&#x27;s speed on code on the same card and context, 60 seconds to read a 500K-token prompt on the fastest engine and 134 on the slowest, and all six codes found in a 503K-token prompt on all three engines.</desc>
+<style>.tok{animation:flow linear infinite}@keyframes flow{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b5e853" stroke-opacity=".05"/></pattern><radialGradient id="v" cx="50%" cy="45%" r="75%"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".6"/></radialGradient></defs>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="#0e100e"/>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="url(#g)"/>
+<rect x="0.0" y="0.0" width="1200.0" height="630.0" rx="0" fill="url(#v)"/>
+<text x="40.0" y="40.0" fill="#b5e853" font-size="14" text-anchor="start" letter-spacing="2">QWEN4 35B-A3B  //  ONE RTX 3090, THREE ENGINES</text>
+<text x="40.0" y="76.0" fill="#efefef" font-size="30" text-anchor="start" font-weight="700">512K of context on one 24 GB card</text>
+<text x="40.0" y="102.0" fill="#9c9c9c" font-size="15" text-anchor="start">Decode tokens per second, one request. Uncensored builds, Windows 11.</text>
+<rect x="40.0" y="128.0" width="220.0" height="334.0" rx="8" fill="#171a17" stroke="#b5e853" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="60.0" y="178.0" fill="#efefef" font-size="28" text-anchor="start" font-weight="700">Qwen4</text>
+<text x="60.0" y="206.0" fill="#9c9c9c" font-size="18" text-anchor="start">35B-A3B</text>
+<line x1="60" y1="226" x2="240" y2="226" stroke="#474747"/>
+<text x="60.0" y="256.0" fill="#efefef" font-size="14" text-anchor="start">256 experts a layer,</text>
+<text x="60.0" y="275.0" fill="#9c9c9c" font-size="14" text-anchor="start">8 used per token</text>
+<text x="60.0" y="314.0" fill="#efefef" font-size="14" text-anchor="start">plus a 20B-parameter</text>
+<text x="60.0" y="333.0" fill="#9c9c9c" font-size="14" text-anchor="start">n-gram lookup table</text>
+<text x="60.0" y="372.0" fill="#efefef" font-size="14" text-anchor="start">1M-token window,</text>
+<text x="60.0" y="391.0" fill="#9c9c9c" font-size="14" text-anchor="start">tested at 512K</text>
+<text x="60.0" y="444.0" fill="#b5e853" font-size="14" text-anchor="start">~3B used a token</text>
+<line x1="260" y1="166.0" x2="300" y2="166.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="166.0" x2="580" y2="166.0" stroke="#474747" stroke-width="2"/>
+<line x1="750" y1="166.0" x2="790" y2="166.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="128.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<rect x="300.0" y="128.0" width="6.0" height="76.0" rx="3" fill="#e76624"/>
+<text x="322.0" y="161.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">QEngine</text>
+<text x="322.0" y="184.0" fill="#9c9c9c" font-size="13" text-anchor="start">Unbound v2.0, 4-bit A-KF</text>
+<rect x="580.0" y="128.0" width="170.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<text x="596.0" y="161.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">512K context</text>
+<text x="596.0" y="184.0" fill="#9c9c9c" font-size="13" text-anchor="start">4-bit KV cache</text>
+<clipPath id="c00"><path d="M790.0,138.0 H962.6 Q967.6,138.0 967.6,143.0 V157.0 Q967.6,162.0 962.6,162.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,138.0 H962.6 Q967.6,138.0 967.6,143.0 V157.0 Q967.6,162.0 962.6,162.0 H790.0 Z" fill="#e76624"/>
+<line x1="750" y1="150.0" x2="1007.6" y2="150.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c00)" class="tok" style="animation-duration:0.225s"/>
+<text x="977.6" y="157.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">296</text>
+<text x="1022.2" y="157.0" fill="#9c9c9c" font-size="13" text-anchor="start">code</text>
+<clipPath id="c01"><path d="M790.0,168.0 H867.2 Q872.2,168.0 872.2,173.0 V187.0 Q872.2,192.0 867.2,192.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,168.0 H867.2 Q872.2,168.0 872.2,173.0 V187.0 Q872.2,192.0 867.2,192.0 H790.0 Z" fill="#e76624"/>
+<line x1="750" y1="180.0" x2="912.2" y2="180.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c01)" class="tok" style="animation-duration:0.487s"/>
+<text x="882.2" y="187.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">137</text>
+<text x="926.8" y="187.0" fill="#9c9c9c" font-size="13" text-anchor="start">prose</text>
+<line x1="260" y1="252.0" x2="300" y2="252.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="252.0" x2="580" y2="252.0" stroke="#474747" stroke-width="2"/>
+<line x1="750" y1="252.0" x2="790" y2="252.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="214.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<rect x="300.0" y="214.0" width="6.0" height="76.0" rx="3" fill="#00a888"/>
+<text x="322.0" y="247.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Basalt-Ampere</text>
+<text x="322.0" y="270.0" fill="#9c9c9c" font-size="13" text-anchor="start">abliterated, NVFP4 pack</text>
+<rect x="580.0" y="214.0" width="170.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<text x="596.0" y="247.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">512K context</text>
+<text x="596.0" y="270.0" fill="#9c9c9c" font-size="13" text-anchor="start">8-bit KV cache</text>
+<clipPath id="c10"><path d="M790.0,224.0 H989.6 Q994.6,224.0 994.6,229.0 V243.0 Q994.6,248.0 989.6,248.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,224.0 H989.6 Q994.6,224.0 994.6,229.0 V243.0 Q994.6,248.0 989.6,248.0 H790.0 Z" fill="#00a888"/>
+<line x1="750" y1="236.0" x2="1034.6" y2="236.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c10)" class="tok" style="animation-duration:0.196s"/>
+<text x="1004.6" y="243.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">341</text>
+<text x="1049.2" y="243.0" fill="#9c9c9c" font-size="13" text-anchor="start">code</text>
+<clipPath id="c11"><path d="M790.0,254.0 H925.4 Q930.4,254.0 930.4,259.0 V273.0 Q930.4,278.0 925.4,278.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,254.0 H925.4 Q930.4,254.0 930.4,259.0 V273.0 Q930.4,278.0 925.4,278.0 H790.0 Z" fill="#00a888"/>
+<line x1="750" y1="266.0" x2="970.4" y2="266.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c11)" class="tok" style="animation-duration:0.285s"/>
+<text x="940.4" y="273.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">234</text>
+<text x="985.0" y="273.0" fill="#9c9c9c" font-size="13" text-anchor="start">prose</text>
+<line x1="260" y1="338.0" x2="300" y2="338.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="338.0" x2="580" y2="338.0" stroke="#474747" stroke-width="2"/>
+<line x1="750" y1="338.0" x2="790" y2="338.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="300.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<rect x="300.0" y="300.0" width="6.0" height="76.0" rx="3" fill="#d28e05"/>
+<text x="322.0" y="333.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">Strata</text>
+<text x="322.0" y="356.0" fill="#9c9c9c" font-size="13" text-anchor="start">abliterated, 3-bit GGUF</text>
+<rect x="580.0" y="300.0" width="170.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<text x="596.0" y="333.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">512K context</text>
+<text x="596.0" y="356.0" fill="#9c9c9c" font-size="13" text-anchor="start">8-bit KV cache</text>
+<clipPath id="c20"><path d="M790.0,310.0 H1017.2 Q1022.2,310.0 1022.2,315.0 V329.0 Q1022.2,334.0 1017.2,334.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,310.0 H1017.2 Q1022.2,310.0 1022.2,315.0 V329.0 Q1022.2,334.0 1017.2,334.0 H790.0 Z" fill="#d28e05"/>
+<line x1="750" y1="322.0" x2="1062.2" y2="322.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c20)" class="tok" style="animation-duration:0.172s"/>
+<text x="1032.2" y="329.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">387</text>
+<text x="1076.8" y="329.0" fill="#9c9c9c" font-size="13" text-anchor="start">code</text>
+<clipPath id="c21"><path d="M790.0,340.0 H938.6 Q943.6,340.0 943.6,345.0 V359.0 Q943.6,364.0 938.6,364.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,340.0 H938.6 Q943.6,340.0 943.6,345.0 V359.0 Q943.6,364.0 938.6,364.0 H790.0 Z" fill="#d28e05"/>
+<line x1="750" y1="352.0" x2="983.6" y2="352.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c21)" class="tok" style="animation-duration:0.260s"/>
+<text x="953.6" y="359.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">256</text>
+<text x="998.2" y="359.0" fill="#9c9c9c" font-size="13" text-anchor="start">prose</text>
+<line x1="260" y1="424.0" x2="300" y2="424.0" stroke="#474747" stroke-width="2"/>
+<line x1="550" y1="424.0" x2="580" y2="424.0" stroke="#474747" stroke-width="2"/>
+<line x1="750" y1="424.0" x2="790" y2="424.0" stroke="#474747" stroke-width="2"/>
+<rect x="300.0" y="386.0" width="250.0" height="76.0" rx="6" fill="#1d201d" stroke="#303030"/>
+<rect x="300.0" y="386.0" width="6.0" height="76.0" rx="3" fill="#338ced"/>
+<text x="322.0" y="419.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">llama.cpp</text>
+<text x="322.0" y="442.0" fill="#9c9c9c" font-size="13" text-anchor="start">same 3-bit GGUF as Strata</text>
+<rect x="580.0" y="386.0" width="170.0" height="76.0" rx="6" fill="#1d201d" stroke="#474747"/>
+<text x="596.0" y="419.0" fill="#efefef" font-size="18" text-anchor="start" font-weight="700">512K context</text>
+<text x="596.0" y="442.0" fill="#9c9c9c" font-size="13" text-anchor="start">8-bit KV cache</text>
+<clipPath id="c30"><path d="M790.0,396.0 H886.4 Q891.4,396.0 891.4,401.0 V415.0 Q891.4,420.0 886.4,420.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,396.0 H886.4 Q891.4,396.0 891.4,401.0 V415.0 Q891.4,420.0 886.4,420.0 H790.0 Z" fill="#338ced"/>
+<line x1="750" y1="408.0" x2="931.4" y2="408.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c30)" class="tok" style="animation-duration:0.394s"/>
+<text x="901.4" y="415.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">169</text>
+<text x="946.0" y="415.0" fill="#9c9c9c" font-size="13" text-anchor="start">code</text>
+<clipPath id="c31"><path d="M790.0,426.0 H866.6 Q871.6,426.0 871.6,431.0 V445.0 Q871.6,450.0 866.6,450.0 H790.0 Z" fill="#fff"/></clipPath>
+<path d="M790.0,426.0 H866.6 Q871.6,426.0 871.6,431.0 V445.0 Q871.6,450.0 866.6,450.0 H790.0 Z" fill="#338ced"/>
+<line x1="750" y1="438.0" x2="911.6" y2="438.0" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 30" clip-path="url(#c31)" class="tok" style="animation-duration:0.490s"/>
+<text x="881.6" y="445.0" fill="#efefef" font-size="20" text-anchor="start" font-weight="700">136</text>
+<text x="926.2" y="445.0" fill="#9c9c9c" font-size="13" text-anchor="start">prose</text>
+<rect x="40.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="60.0" y="550.0" fill="#b5e853" font-size="36" text-anchor="start" font-weight="700">2x</text>
+<text x="190.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">llama.cpp&#x27;s code speed;</text>
+<text x="190.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">1.0-1.9x on prose, same</text>
+<text x="190.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">card, same 512K context</text>
+<rect x="420.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="440.0" y="550.0" fill="#b5e853" font-size="36" text-anchor="start" font-weight="700">60 s</text>
+<text x="570.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">to read a 500K-token</text>
+<text x="570.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">prompt on the fastest;</text>
+<text x="570.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">134 s on the slowest</text>
+<rect x="800.0" y="490.0" width="360.0" height="96.0" rx="8" fill="#171a17" stroke="#303030"/>
+<text x="820.0" y="550.0" fill="#b5e853" font-size="36" text-anchor="start" font-weight="700">6/6</text>
+<text x="950.0" y="526.0" fill="#efefef" font-size="14" text-anchor="start">codes found in a 503K-</text>
+<text x="950.0" y="546.0" fill="#9c9c9c" font-size="14" text-anchor="start">token prompt, twice,</text>
+<text x="950.0" y="566.0" fill="#9c9c9c" font-size="14" text-anchor="start">on all three engines</text>
+<text x="40.0" y="614.0" fill="#9c9c9c" font-size="12" text-anchor="start">Median of three 512-token replies, greedy, thinking off, the other 3090 idle. QEngine with a warm file cache: 494 and 220. 30 December 2026.</text>
+</svg>
